@@ -1,0 +1,208 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function pessoa(n) { return n in ['Cledna','Misael','Lais','Larissa','Thiago']; }
+
+    // Lista de tarefas: o app cadastra sozinho na primeira vez. Para mudar depois, use o console.
+    match /tarefas/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['nome','pts','freq','cat','lendaria','conqNome','conqIcone'])
+                    && request.resource.data.nome is string && request.resource.data.nome.size() <= 60
+                    && request.resource.data.freq in ['dia','3x','semana','unica']
+                    && request.resource.data.pts is int && request.resource.data.pts <= 300;
+      // tarefa de "só uma vez": o app marca como concluída
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['concluida'])
+                    && request.resource.data.concluida is bool;
+    }
+
+    // Sugestões de tarefa: a família vota, e com 3 aprovações vira tarefa.
+    match /sugestoes/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['nome','pts','freq','cat','quem','quando','votos','status'])
+                    && pessoa(request.resource.data.quem)
+                    && request.resource.data.nome is string && request.resource.data.nome.size() <= 60
+                    && request.resource.data.pts is int && request.resource.data.pts <= 30
+                    && request.resource.data.freq in ['dia','3x','semana','unica']
+                    && request.resource.data.status == 'aberta';
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votos','status'])
+                    && request.resource.data.votos.keys().hasOnly(['Cledna','Misael','Lais','Larissa','Thiago'])
+                    && request.resource.data.status in ['aberta','aprovada','retirada'];
+    }
+
+    // Cada "EU QUE FIZ!". Depois de criado, só dá pra mexer nos votos de contestação.
+    match /feitos/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['tarefa','nome','cat','pts','quem','quando','contra','grupo','foto','equipe'])
+                    && pessoa(request.resource.data.quem)
+                    && request.resource.data.pts is int && request.resource.data.pts <= 300
+                    && request.resource.data.contra.size() == 0;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['contra'])
+                    && request.resource.data.contra.keys().hasOnly(['Cledna','Misael','Lais','Larissa','Thiago']);
+    }
+
+    // Fotos de comprovação. Só podem ser apagadas depois de 30 dias.
+    match /fotos/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['img','quando','antes'])
+                    && request.resource.data.img is string
+                    && request.resource.data.img.size() < 400000
+                    && (!('antes' in request.resource.data) || (request.resource.data.antes is string && request.resource.data.antes.size() < 400000));
+      allow delete: if resource.data.quando < request.time.toMillis() - 30 * 86400000;
+    }
+
+    // Quem pegou qual tarefa hoje.
+    match /pegas/{id} {
+      allow read, delete: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['quem','dia']) && pessoa(request.resource.data.quem);
+    }
+
+    // Prêmio do mês.
+    match /config/geral {
+      allow read: if true;
+      allow write: if request.resource.data.keys().hasOnly(['premio'])
+                   && request.resource.data.premio is string && request.resource.data.premio.size() <= 120;
+    }
+
+    // ===== Etapa 2: Contas, Mercado e Metas =====
+    function valorOk(v) { return v is int && v > 0 && v < 1000000000; }
+
+    match /contas/{id} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['nome','venc','ativa'])
+                            && request.resource.data.nome is string && request.resource.data.nome.size() <= 40
+                            && request.resource.data.venc is int && request.resource.data.venc >= 1 && request.resource.data.venc <= 31
+                            && request.resource.data.ativa is bool;
+    }
+
+    match /pagamentos/{id} {
+      allow read, delete: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['conta','mes','quem','valor','pago','pagoEm'])
+                            && pessoa(request.resource.data.quem)
+                            && request.resource.data.pago is bool
+                            && (!('valor' in request.resource.data) || valorOk(request.resource.data.valor));
+    }
+
+    match /compras/{id} {
+      allow read, delete: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['quem','valor','local','quando','mes'])
+                            && pessoa(request.resource.data.quem)
+                            && valorOk(request.resource.data.valor)
+                            && request.resource.data.local is string && request.resource.data.local.size() <= 40;
+    }
+
+    // Comprovantes e notas: guardados por 12 meses. Notas do mercado podem ser apagadas junto com a compra.
+    match /comprovantes/{id} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['img','quando'])
+                            && request.resource.data.img is string
+                            && request.resource.data.img.size() < 600000;
+      allow delete: if id.matches('compra-.*') || resource.data.quando < request.time.toMillis() - 365 * 86400000;
+    }
+
+    match /metas/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['titulo','tipo','alvo','quem','quando','votos','status'])
+                    && pessoa(request.resource.data.quem)
+                    && request.resource.data.titulo is string && request.resource.data.titulo.size() <= 60
+                    && request.resource.data.tipo in ['mercado','contas','outra']
+                    && request.resource.data.status == 'aberta';
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votos','status'])
+                    && request.resource.data.votos.keys().hasOnly(['Cledna','Misael','Lais','Larissa','Thiago'])
+                    && request.resource.data.status in ['aberta','ativa','concluida','retirada'];
+    }
+
+    // ===== Fase 3: Conquistas =====
+    match /conquistas/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['quem','ach','quando'])
+                    && pessoa(request.resource.data.quem)
+                    && (request.resource.data.ach in ['cama1','cama30','louca10','banheiro5','pet20','atrasada','madrugador','maratona','dono','sofa3','detetive','pinoquio','iluminado','contador']
+                        || request.resource.data.ach.matches('lenda-[a-z0-9-]+'))
+                    && id == request.resource.data.quem + '_' + request.resource.data.ach;
+      // conquista lendária some se a tarefa lendária for anulada
+      allow delete: if resource.data.ach.matches('lenda-.*');
+    }
+
+    // Título escolhido: só pode usar uma conquista que a pessoa já tem.
+    match /titulos/{p} {
+      allow read: if true;
+      allow delete: if pessoa(p);
+      allow create, update: if pessoa(p) && request.resource.data.keys().hasOnly(['ach'])
+                            && exists(/databases/$(database)/documents/conquistas/$(p + '_' + request.resource.data.ach));
+    }
+
+    // ===== Fase 3 Pro Max e Fase 4 =====
+    match /lista/{id} {
+      allow read, delete: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['nome','secao','quem','quando','comprado','compradoPor','compradoEm'])
+                            && request.resource.data.nome is string && request.resource.data.nome.size() <= 40
+                            && request.resource.data.secao in ['mercado','limpeza','outros']
+                            && pessoa(request.resource.data.quem);
+    }
+
+    match /lendas_feitas/{id} {
+      allow read, delete: if true;
+      allow create, update: if id.matches('lenda-.*') && request.resource.data.keys().hasOnly(['quem','quando','grupo'])
+                            && request.resource.data.quem is list;
+    }
+
+    // Sugestão de lendária: só vira tarefa com aprovação de todos.
+    match /lendas_sug/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['nome','pts','conqNome','conqIcone','quem','quando','votos','status'])
+                    && pessoa(request.resource.data.quem)
+                    && request.resource.data.nome is string && request.resource.data.nome.size() <= 60
+                    && request.resource.data.conqNome is string && request.resource.data.conqNome.size() <= 50
+                    && request.resource.data.pts is int && request.resource.data.pts >= 50 && request.resource.data.pts <= 150
+                    && request.resource.data.status == 'aberta';
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votos','status'])
+                    && request.resource.data.votos.keys().hasOnly(['Cledna','Misael','Lais','Larissa','Thiago'])
+                    && request.resource.data.status in ['aberta','aprovada','retirada'];
+    }
+
+    // ===== Lista inteligente (13/12) =====
+    // Notas fiscais importadas (NFC-e). Não dá pra editar: se errou, apaga e importa de novo.
+    match /notas/{id} {
+      allow read, delete: if true;
+      allow create: if request.resource.data.keys().hasOnly(['quem','quando','mes','mercado','total','chave','itens'])
+                    && pessoa(request.resource.data.quem)
+                    && request.resource.data.quando is int
+                    && request.resource.data.mes is string && request.resource.data.mes.size() == 7
+                    && request.resource.data.mercado is string && request.resource.data.mercado.size() <= 40
+                    && request.resource.data.total is int && request.resource.data.total >= 0
+                    && request.resource.data.itens is list && request.resource.data.itens.size() <= 200;
+    }
+
+    // Tradução das abreviações que a família corrigiu.
+    match /traducoes/{id} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['bruto','nome','quem','quando'])
+                            && pessoa(request.resource.data.quem)
+                            && request.resource.data.nome is string && request.resource.data.nome.size() <= 40
+                            && request.resource.data.bruto is string && request.resource.data.bruto.size() <= 80;
+    }
+
+    // Resumo para outro app (Faz Tudo) ler: lista de compras + gasto do mercado do mês.
+    match /integracao/{id} {
+      allow read: if true;
+      allow create, update: if id == 'faz-tudo'
+                            && request.resource.data.keys().hasOnly(['versao','atualizado','lista','mercado','json'])
+                            && request.resource.data.lista is list
+                            && request.resource.data.json is string && request.resource.data.json.size() < 200000;
+    }
+
+    // ===== Etapa 5: Rotina da casa =====
+    // Missões fixas por dia da semana (0=dom ... 6=sáb). Qualquer pessoa muda; para tirar, ativa=false (nada é apagado).
+    match /rotina/{id} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['nome','pts','cat','dias','ativa','quem','quando'])
+                            && pessoa(request.resource.data.quem)
+                            && request.resource.data.nome is string && request.resource.data.nome.size() >= 1 && request.resource.data.nome.size() <= 40
+                            && request.resource.data.pts is int && request.resource.data.pts >= 1 && request.resource.data.pts <= 30
+                            && request.resource.data.cat is string && request.resource.data.cat.size() <= 20
+                            && request.resource.data.dias is list && request.resource.data.dias.size() >= 1 && request.resource.data.dias.size() <= 7
+                            && request.resource.data.ativa is bool
+                            && request.resource.data.quando is int;
+    }
+  }
+}

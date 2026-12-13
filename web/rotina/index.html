@@ -1,0 +1,1258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFC629">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Eu Que Fiz!">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC629'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%231D1600'%3E!%3C/text%3E%3C/svg%3E">
+<title>Eu Que Fiz!</title>
+<meta name="description" content="Organize as tarefas da casa e some pontos com a família.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eu Que Fiz!">
+<meta property="og:description" content="Organize as tarefas da casa e some pontos com a família.">
+<meta property="og:image" content="https://eu-que-fiz-7f84b.web.app/icon-512.png">
+<meta property="og:url" content="https://eu-que-fiz-7f84b.web.app/">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600&display=swap">
+<style>
+/* Layout: one narrow phone column; sticky header + bottom tab bar; cards are chores, the yellow stamp is the one loud thing */
+:root{
+  --bg:#F5F3EE; --surface:#FFFFFF; --surface2:#ECE9E2; --ink:#22201C; --muted:#6E685F;
+  --accent:#FFC629; --accent-ink:#1D1600; --blue:#2F5BBF; --late:#C2412F; --ok:#2F7D55; --line:#E2DED5;
+  --display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;
+  --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#161513; --surface:#1F1E1B; --surface2:#2A2825; --ink:#EEEAE3; --muted:#A39D93;
+  --accent:#FFC629; --accent-ink:#1D1600; --blue:#8DA9EE; --late:#EB7A68; --ok:#6CC294; --line:#34312C; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#161513; --surface:#1F1E1B; --surface2:#2A2825; --ink:#EEEAE3; --muted:#A39D93;
+  --accent:#FFC629; --accent-ink:#1D1600; --blue:#8DA9EE; --late:#EB7A68; --ok:#6CC294; --line:#34312C; color-scheme:dark}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;-webkit-text-size-adjust:100%}
+img{max-width:100%}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 110px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px 10px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1;letter-spacing:-.01em;margin:0}
+.logo span{background:var(--accent);color:var(--accent-ink);padding:0 .25em;border-radius:6px;display:inline-block;transform:rotate(-3deg)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.me{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px 6px 6px;font-weight:600}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:600;color:#fff;font-size:.95rem;flex:none}
+.banner{background:var(--late);color:#fff;border-radius:var(--r);padding:12px 14px;font-weight:600;display:flex;gap:10px;align-items:center;margin-block:4px 14px}
+.banner b{font-family:var(--display);font-size:1.4rem;line-height:1}
+.banner.missao{background:var(--accent);color:var(--accent-ink)}
+.note{color:var(--muted);font-size:.9rem;padding:10px 2px}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;margin:22px 0 8px;text-wrap:balance;display:flex;align-items:baseline;gap:8px}
+h2 small{font-family:var(--body);font-weight:600;font-size:.8rem;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.card.late{border-color:var(--late);box-shadow:inset 4px 0 0 var(--late)}
+.row{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.tname{font-weight:600;font-size:1.05rem;min-width:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--muted);font-size:.82rem}
+.chip{background:var(--surface2);border-radius:999px;padding:2px 9px;font-weight:600;font-size:.75rem;letter-spacing:.02em}
+.pts{font-family:var(--display);font-weight:600;font-size:1.3rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pts.x2{color:var(--late)}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border-radius:10px;padding:9px 14px;font-weight:600;font-size:.92rem;border:1.5px solid var(--line);background:var(--surface)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.claim.mine{background:var(--blue);border-color:var(--blue);color:#fff}
+.stamp{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-family:var(--display);letter-spacing:.02em;font-size:1.02rem;padding:7px 16px;flex:1}
+.done-list .card{flex-direction:row;align-items:center;padding:10px 14px}
+.done-list .tname{font-size:.95rem;font-weight:600}
+details summary{cursor:pointer;font-family:var(--display);font-weight:600;font-size:1.1rem;padding:16px 0 8px;color:var(--muted)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+nav button{flex:1;min-width:0;max-width:110px;padding:8px 0 10px;font-weight:600;font-size:.62rem;letter-spacing:-.01em;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);border-top:3px solid transparent}
+nav button[aria-current="page"]{color:var(--ink);border-top-color:var(--accent)}
+.subtabs{display:flex;gap:8px;margin:2px 0 16px;overflow-x:auto;scrollbar-width:none}
+.subtab{flex:0 0 auto;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--muted);font-weight:600;font-size:.9rem}
+.subtab[aria-selected="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.skeleton{display:flex;flex-direction:column;gap:12px;padding-top:8px}
+.sk-card{height:84px;border-radius:var(--r);background:var(--surface2);border:1px solid var(--line)}
+.rank{display:flex;flex-direction:column;gap:8px}
+.rk{display:grid;grid-template-columns:28px 34px 1fr auto;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px}
+.rk .pos{font-family:var(--display);font-weight:600;font-size:1.3rem;color:var(--muted);text-align:center}
+.rk.first{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.bar{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--blue);border-radius:99px}
+.medals{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.medal{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:10px 12px}
+.medal .t{font-family:var(--display);font-weight:600;line-height:1.1}
+.medal .w{font-weight:600;color:var(--muted);font-size:.88rem}
+.prize{background:var(--surface);border:2px solid var(--accent);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px}
+.prize input{font:inherit;width:100%;padding:9px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.feed .card{gap:8px}
+.feed img{border-radius:10px;max-height:340px;object-fit:cover;width:100%}
+.void{opacity:.6}
+.void .tname{text-decoration:line-through}
+.tag-void{color:var(--late);font-weight:600;font-size:.82rem}
+.btn.contest.on{background:var(--late);border-color:var(--late);color:#fff}
+.overlay{position:fixed;inset:0;z-index:20;background:rgba(10,14,22,.6);display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--surface);color:var(--ink);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:20px max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:14px;max-height:92vh;overflow:auto}
+.sheet h3{font-family:var(--display);font-weight:600;font-size:1.45rem;margin:0;line-height:1.1;text-wrap:balance}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.people button{display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;border:1.5px solid var(--line);font-weight:600;font-size:1.05rem;background:var(--bg)}
+.pick{border:2px dashed var(--line);border-radius:var(--r);padding:22px 14px;text-align:center;font-weight:600;color:var(--muted);display:block;cursor:pointer}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.preview{border-radius:12px;max-height:300px;object-fit:cover;width:100%}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) rotate(-4deg);z-index:30;background:var(--accent);color:var(--accent-ink);font-family:var(--display);font-weight:600;font-size:1.6rem;padding:10px 22px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);animation:pop .5s ease-out;white-space:nowrap;max-width:calc(100vw - 32px)}
+.toast.small{font-size:1rem;transform:translateX(-50%)}
+@keyframes pop{from{transform:translateX(-50%) scale(1.6) rotate(-10deg);opacity:0}to{transform:translateX(-50%) rotate(-4deg);opacity:1}}
+@media (prefers-reduced-motion:reduce){.toast{animation:none}}
+.err{color:var(--late);font-weight:600}
+.av-wrap{position:relative;display:inline-flex;flex:none}
+.av-badge{position:absolute;right:-7px;bottom:-6px;font-size:.85rem;line-height:1;background:var(--surface);border-radius:50%;padding:2px;box-shadow:0 0 0 1px var(--line)}
+.conq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.conq{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.conq.mine{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.conq.title{background:color-mix(in srgb,var(--accent) 18%,var(--surface))}
+.conq.locked{background:var(--surface2);border-style:solid;color:var(--muted)}
+.conq .ci{font-size:2rem;line-height:1}
+.conq .cn{font-family:var(--display);font-weight:600;line-height:1.15}
+.conq .cd{font-size:.82rem;color:var(--muted)}
+.conq .cw{display:flex;gap:4px;flex-wrap:wrap}
+.conq-post{border-color:var(--accent)}
+.ni{font-size:1.15rem;line-height:1;filter:grayscale(1);opacity:.7}
+nav button[aria-current="page"] .ni{filter:none;opacity:1}
+:root{--gold1:#F7D774;--gold2:#C9A227;--gold3:#8A6A00}
+.card.lenda{position:relative;overflow:hidden;border:2px solid var(--gold2);background:linear-gradient(135deg,color-mix(in srgb,var(--gold1) 30%,var(--surface)),var(--surface) 55%,color-mix(in srgb,var(--gold1) 22%,var(--surface)));box-shadow:0 0 0 1px var(--gold1),0 6px 22px color-mix(in srgb,var(--gold2) 35%,transparent)}
+.card.lenda::after{content:"";position:absolute;inset:-50% auto -50% -60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:reflexo 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes reflexo{0%,60%{left:-60%}100%{left:130%}}
+.lenda-pts{color:var(--gold3)}
+:root[data-theme="dark"] .lenda-pts{color:var(--gold1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lenda-pts{color:var(--gold1)}}
+.lenda-chip{background:linear-gradient(90deg,var(--gold1),var(--gold2));color:#2A1E00}
+.lenda-btn{background:linear-gradient(90deg,var(--gold1),var(--gold2));border-color:var(--gold2);color:#2A1E00}
+.lenda-h{background:linear-gradient(90deg,var(--gold2),var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lenda-h small{-webkit-text-fill-color:var(--muted)}
+.lenda-title{color:var(--gold3)}
+.lenda-card{border-color:var(--gold2)}
+.lenda-feita{border-color:var(--gold2)}
+.lenda-conq{border:2px solid var(--gold2);background:linear-gradient(160deg,color-mix(in srgb,var(--gold1) 35%,var(--surface)),var(--surface))}
+.lenda-locked{border-color:var(--gold2)}
+.brilho{animation:brilho 2.4s ease-in-out infinite;filter:drop-shadow(0 0 6px var(--gold1))}
+@keyframes brilho{0%,100%{filter:drop-shadow(0 0 3px var(--gold1))}50%{filter:drop-shadow(0 0 12px var(--gold2))}}
+.av-wrap.lenda .av{box-shadow:0 0 0 2px var(--gold2),0 0 10px var(--gold1);animation:brilho 2.4s ease-in-out infinite}
+.lista-sec{gap:10px}
+.itens{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.itens li{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line)}
+.itens li label{flex:1;font-weight:600;min-width:0}
+.itens li input{width:22px;height:22px;accent-color:var(--ok);flex:none}
+.itens.feitos li label{text-decoration:line-through;color:var(--muted);font-weight:600}
+.itens .x{color:var(--muted);padding:4px 8px;border-radius:8px}
+.sugs{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip-btn{background:var(--surface2);border-radius:999px;padding:4px 10px;font-weight:600;font-size:.8rem}
+@media (prefers-reduced-motion:reduce){.card.lenda::after,.brilho,.av-wrap.lenda .av{animation:none}}
+.trofeu{font-size:4.5rem;line-height:1;animation:pop2 .6s ease-out}
+@keyframes pop2{from{transform:scale(.2) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.trofeu{animation:none}}
+
+/* Direção "porta da geladeira": papel quente, amarelo só no logo, na Missão do dia e no carimbo */
+h2{font-family:var(--body);font-weight:600;font-size:1.05rem;margin:28px 0 8px}
+h2 small{font-weight:400}
+.tasks{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.task{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:12px 12px 12px 16px;border-top:1px solid var(--line)}
+.task:first-child{border-top:0}
+.task.late{box-shadow:inset 3px 0 0 var(--late)}
+.task.mine{background:color-mix(in srgb,var(--blue) 6%,var(--surface))}
+.tmain{min-width:0;display:flex;flex-direction:column;gap:2px}
+.task .tname{font-weight:600;font-size:1rem;line-height:1.3}
+.task .meta{font-size:.82rem;gap:4px}
+.tlinks{margin-top:2px}
+.link{color:var(--blue);font-weight:600;font-size:.82rem;padding:2px 0}
+.fiz{display:flex;align-items:center;gap:6px;height:40px;padding:0 14px 0 10px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;transition:background-color .15s,border-color .15s,transform .1s}
+.fiz svg{display:block}
+.fiz:hover{border-color:var(--ink)}
+.fiz:active{transform:scale(.97)}
+.fiz:disabled{opacity:.4;cursor:not-allowed}
+.task.late .fiz-pts{color:var(--late)}
+.bilhete{background:var(--accent);color:var(--accent-ink);border-radius:var(--r);padding:4px;margin:4px 0 8px}
+.bilhete-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:10px 12px 8px}
+.bilhete-h b{font-family:var(--display);font-weight:800;font-size:1.25rem;line-height:1}
+.bilhete-h span{font-size:.82rem;opacity:.75}
+.bilhete .task{background:#FFFDF6;color:#22201C;border-radius:10px}
+.bilhete .task .meta{color:#6E685F}
+.bilhete .fiz{background:#22201C;border-color:#22201C;color:#FFF}
+details summary{font-family:var(--body);font-weight:600;font-size:.95rem;padding:14px 4px 8px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:" +";color:var(--muted)}
+details[open] summary::after{content:" −"}
+.card{border-radius:var(--r);padding:14px 16px}
+.chip{font-weight:600;letter-spacing:0;font-size:.75rem}
+.btn{border-radius:10px;font-weight:600;transition:background-color .15s,border-color .15s}
+.stamp{font-family:var(--body);font-weight:600;letter-spacing:0;font-size:.95rem}
+.ni{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:none;opacity:1;font-size:inherit}
+nav button{font-size:.7rem;font-weight:600;gap:4px;padding:10px 0 12px;letter-spacing:0}
+nav button[aria-current="page"]{border-top-color:var(--ink)}
+.subtab{font-weight:600;border-width:1px}
+.rank{gap:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.rk{border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 16px}
+.rk:first-child{border-top:0}
+.rk .pos{font-size:1.1rem}
+.rk.first{box-shadow:inset 3px 0 0 var(--accent);border-color:var(--line)}
+.rk.first .pos{color:var(--ink)}
+.bar{height:4px}
+.bar i{background:var(--ink);opacity:.55}
+.rk.first .bar i{background:var(--accent);opacity:1}
+.prize{border:1px solid var(--line)}
+.medal{border-style:solid}
+.toast{font-size:1.3rem;padding:8px 18px;border:2px solid var(--accent-ink);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+/* lendárias: dourado sem brilho piscando */
+.card.lenda::after{display:none}
+.card.lenda{box-shadow:none;background:color-mix(in srgb,var(--gold1) 14%,var(--surface))}
+.brilho,.av-wrap.lenda .av{animation:none;filter:none}
+.lenda-h{background:none;color:var(--gold3)}
+.lenda-chip,.lenda-btn{background:var(--gold1)}
+.lenda-conq{background:color-mix(in srgb,var(--gold1) 18%,var(--surface))}
+.stamp{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.banner{font-weight:600}
+.banner.aviso{background:var(--surface2);color:var(--ink)}
+.pick{border-style:solid;border-width:1px;font-weight:600}
+
+/* v2: mais arrumado e com um pouco mais de cor */
+:root{--yolk:#FFC629}
+.task{grid-template-columns:1fr 84px;gap:14px;padding:12px 12px 12px 18px;position:relative}
+.task::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 4px 4px 0;background:var(--c)}
+.task.late::before{background:var(--late)}
+.task.late{box-shadow:none}
+.tcat{font-size:.75rem;font-weight:600;color:var(--c);line-height:1.2}
+.task .tname{font-size:1.02rem}
+.fiz{position:relative;width:84px;height:40px;padding:0;justify-content:center;gap:0;overflow:hidden;border-color:color-mix(in srgb,var(--c) 35%,var(--line));color:var(--ink)}
+.fiz-n{font-size:1.02rem;font-weight:600;transition:transform .18s ease,opacity .18s ease}
+.fiz-s{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:.86rem;background:var(--yolk);color:var(--accent-ink);transform:translateY(140%) rotate(-8deg);transition:transform .22s cubic-bezier(.3,1.4,.5,1)}
+.fiz.on{border-color:var(--yolk)}
+.fiz.on .fiz-n{opacity:0;transform:translateY(-60%)}
+.fiz.on .fiz-s{transform:none}
+.fiz:hover{border-color:var(--c)}
+.task.late .fiz-n{color:var(--late)}
+.bilhete .task::before{display:none}
+.bilhete .task{padding-left:14px}
+.bilhete .fiz{background:#22201C;border-color:#22201C;color:#FFF}
+.bilhete .tcat{color:#6E685F}
+.subtabs{background:var(--surface2);padding:4px;border-radius:12px;gap:4px;display:inline-flex;max-width:100%}
+.subtab{border:0;background:none;padding:7px 16px;border-radius:9px}
+.subtab[aria-selected="true"]{background:var(--surface);color:var(--ink);border:0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+nav button[aria-current="page"]{color:var(--ink);border-top-color:var(--yolk)}
+nav button[aria-current="page"] .ni{stroke:var(--ink);fill:color-mix(in srgb,var(--yolk) 55%,transparent)}
+.bar{height:6px}
+.bar i{opacity:1}
+.rk.first .bar i{opacity:1}
+.rk.first{box-shadow:inset 4px 0 0 var(--yolk)}
+.done-list .card{gap:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 class="logo"><span>Eu Que Fiz!</span></h1>
+    <button class="me" id="meBtn" type="button" hidden></button>
+  </header>
+  <div id="status" class="note">Carregando as tarefas da casa…</div>
+  <main id="view"></main>
+</div>
+<nav id="nav">
+  <button type="button" data-grupo="casa" aria-current="page"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Casa</button>
+  <button type="button" data-grupo="lista"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6"/></svg>Lista</button>
+  <button type="button" data-grupo="placar"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Placar</button>
+  <button type="button" data-grupo="financas"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/></svg>Finanças</button>
+</nav>
+<div id="modal"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+// >>> COLE AQUI O firebaseConfig DO SEU PROJETO <<<
+const firebaseConfig = {
+  apiKey: "AIzaSyA4Rg4sXV0d6WhOR1WCdKjz-mqYazgW7JA",
+  authDomain: "eu-que-fiz-7f84b.firebaseapp.com",
+  projectId: "eu-que-fiz-7f84b",
+  storageBucket: "eu-que-fiz-7f84b.firebasestorage.app",
+  messagingSenderId: "64612542727",
+  appId: "1:64612542727:web:b33cdeea52f480b3863da2"
+};
+const TAREFAS_PADRAO={
+ "lavar-louca":["Lavar a louça",10,"dia","louca"],"guardar-louca":["Secar e guardar a louça",5,"dia","louca"],
+ "cama":["Arrumar a cama",3,"dia","casa"],
+ "cozinhar":["Fazer o almoço ou jantar",15,"dia","cozinha"],"mesa-fogao":["Limpar a mesa e o fogão",5,"dia","cozinha"],
+ "pet-comida":["Dar comida e água pro pet",5,"dia","pet"],"pet-sujeira":["Limpar a sujeira do pet",8,"dia","pet"],
+ "varrer-casa":["Varrer a casa",10,"3x","limpeza"],"pano-chao":["Passar pano no chão",15,"3x","limpeza"],
+ "lavar-roupa":["Lavar e estender a roupa",10,"3x","roupa"],"dobrar-roupa":["Recolher e dobrar a roupa",10,"3x","roupa"],
+ "regar-plantas":["Regar as plantas",5,"3x","plantas"],"varrer-quintal":["Varrer o quintal",10,"3x","quintal"],
+ "banheiro":["Limpar o banheiro",20,"semana","banheiro"],"po-moveis":["Tirar o pó dos móveis",10,"semana","limpeza"],
+ "roupa-cama":["Trocar a roupa de cama",10,"semana","roupa"],"mercado":["Fazer a compra do mercado",15,"semana","compras"],
+ "geladeira":["Limpar a geladeira",15,"semana","cozinha"],"lavar-quintal":["Lavar o quintal",15,"semana","quintal"],
+ "banho-pet":["Dar banho no pet",15,"semana","pet"],"site-tarefas":["Fazer um site pra organizar as tarefas",1,"unica","casa"]};
+const TAREFAS_REMOVIDAS=["lixo"]; // tarefas antigas escondidas do app (os pontos já feitos continuam valendo)
+const DIAS_FOTO=30;
+const PESSOAS=["Cledna","Misael","Lais","Larissa","Thiago"];
+const CORES={Cledna:"#C2417A",Misael:"#2E7D5B",Lais:"#7A4FD0",Larissa:"#D2652A",Thiago:"#2E64D6"};
+const VOTOS_PRA_ANULAR=3; // maioria dos outros 4
+const FREQ={dia:{d:1,txt:"todo dia"},"3x":{d:2,txt:"3x por semana"},semana:{d:7,txt:"1x por semana"},unica:{d:99999,txt:"só uma vez"}};
+const ORDEM_MANHA=["cama"]; // primeiras do dia
+const HORARIO=["cozinhar"]; // tarefas de horário certo (almoço/jantar): vêm logo depois da cama
+const INDIVIDUAIS=["cama"]; // tarefas que cada pessoa faz a sua (1x por dia cada)
+// Missões extras: aparecem só nos dias marcados (0=dom, 1=seg ... 6=sáb, horário de São Paulo)
+const MISSOES_EXTRAS=[
+ {id:"lixo-seco",nome:"Tirar o Lixo Seco",pts:10,cat:"casa",dias:[1,3,5],freqTxt:"Seg, qua e sex"},
+ {id:"lixo-organico",nome:"Tirar o Lixo Orgânico",pts:10,cat:"casa",dias:[2,4,6],freqTxt:"Ter, qui e sáb"}];
+function diaSemanaSP(){const w=new Intl.DateTimeFormat("en-US",{timeZone:"America/Sao_Paulo",weekday:"short"}).format(new Date());return["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(w)}
+function missoesExtrasHoje(){const d=diaSemanaSP();return MISSOES_EXTRAS.filter(m=>m.dias.includes(d)).map(t=>{
+  const f=S.feitos.filter(x=>x.tarefa===t.id&&valido(x)&&x.quando>=dayStart(Date.now())).sort((a,b)=>b.quando-a.quando)[0];
+  return [t,f?{st:"ok",ultimo:f}:{st:"pendente",ultimo:null}]})}
+function individual(t){return !!t.individual||INDIVIDUAIS.includes(t.id)}
+const VOTOS_PRA_APROVAR=3; // sugestão vira tarefa com 3 "Aprovo" (quem sugeriu já conta)
+const CAT={louca:"Louça",cozinha:"Cozinha",limpeza:"Limpeza",roupa:"Roupa",banheiro:"Banheiro",pet:"Pet",quintal:"Quintal",plantas:"Plantas",casa:"Casa",compras:"Compras"};
+const CATCOR={louca:"#1F8A80",cozinha:"#D4552F",limpeza:"#3563C9",roupa:"#8556C9",banheiro:"#1C8FB0",pet:"#C47A12",quintal:"#3B8C47",plantas:"#3B8C47",casa:"#6A6459",compras:"#C63D73"};
+const MEDALHAS=[["louca","Craque da Louça"],["banheiro","Mestre do Banheiro"],["pet","Melhor Amigo do Pet"],["quintal","Dono do Quintal"],["roupa","Rei do Varal"]];
+const DAY=86400000;
+
+const S={db:null,tarefas:[],sugestoes:[],pegas:{},feitos:[],config:{},tab:"hoje",eu:null,loaded:0};
+try{S.eu=localStorage.getItem("euquefiz.eu")}catch(e){}
+if(!PESSOAS.includes(S.eu))S.eu=null;
+
+function el(tag,props,...kids){const n=document.createElement(tag);if(props)for(const k in props){const v=props[k];if(v==null||v===false)continue;if(k==="class")n.className=v;else if(k==="text")n.textContent=v;else if(k==="html")n.innerHTML=v;else if(k.startsWith("on"))n.addEventListener(k.slice(2),v);else if(k==="style")n.style.cssText=v;else n.setAttribute(k,v===true?"":v)}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c instanceof Node?c:document.createTextNode(String(c)))}return n}
+const CHECK='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function avatar(nome){return el("span",{class:"av",style:"background:"+(CORES[nome]||"#667")},(nome||"?")[0])}
+function dayStart(t){const d=new Date(t);d.setHours(0,0,0,0);return d.getTime()}
+function weekStart(t){const d=new Date(dayStart(t));const wd=(d.getDay()+6)%7;return d.getTime()-wd*DAY}
+function monthStart(t){const d=new Date(t);return new Date(d.getFullYear(),d.getMonth(),1).getTime()}
+function hojeStr(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function quandoTxt(t){const n=Math.round((dayStart(Date.now())-dayStart(t))/DAY);const h=new Date(t).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});return n===0?"hoje, "+h:n===1?"ontem, "+h:"há "+n+" dias"}
+function votos(f){return Object.keys(f.contra||{}).filter(k=>f.contra[k])}
+function votosPraAnular(f){return Math.max(1,Math.min(VOTOS_PRA_ANULAR,PESSOAS.length-(f.equipe&&f.equipe.length||1)))}
+function valido(f){return votos(f).length<votosPraAnular(f)}
+function toast(txt,small){const t=el("div",{class:"toast"+(small?" small":""),role:"status",text:txt});document.body.append(t);setTimeout(()=>t.remove(),small?2600:1800)}
+
+function estadoTarefa(t){
+  const feitos=S.feitos.filter(f=>f.tarefa===t.id&&valido(f));
+  const ultimo=feitos.reduce((a,f)=>!a||f.quando>a.quando?f:a,null);
+  if(individual(t)){const hoje=feitos.filter(f=>f.quando>=dayStart(Date.now()));const meu=hoje.find(f=>f.quem===S.eu);
+    return meu?{st:"ok",ultimo:meu,hoje:hoje.map(f=>f.quem)}:{st:"pendente",ultimo:null,hoje:hoje.map(f=>f.quem)}}
+  if(t.freq==="unica")return (t.concluida||ultimo)?{st:"feita",ultimo}:{st:"pendente",ultimo:null};
+  if(t.freq==="3x"){const naSemana=feitos.filter(f=>f.quando>=weekStart(Date.now())).length;const hojeFeita=feitos.some(f=>f.quando>=dayStart(Date.now()));
+    return (naSemana>=3||hojeFeita)?{st:"ok",ultimo,semana:naSemana}:{st:"pendente",ultimo,semana:naSemana}}
+  const iv=(FREQ[t.freq]||FREQ.semana).d;
+  if(!ultimo)return{st:"pendente",ultimo:null};
+  const dias=Math.round((dayStart(Date.now())-dayStart(ultimo.quando))/DAY);
+  if(dias<iv)return{st:"ok",ultimo};
+  if(dias>iv)return{st:"atrasada",ultimo,dias};
+  return{st:"pendente",ultimo};
+}
+function pegaDe(id){const p=S.pegas[id];return p&&p.dia===hojeStr()?p.quem:null}
+
+/* ---------- views ---------- */
+/* Barra de baixo: 4 grupos, cada um com abas no topo */
+const GRUPOS={
+  casa:{abas:[["hoje","Tarefas"],["mural","Mural"]]},
+  lista:{abas:[["lista","Lista"]]},
+  placar:{abas:[["placar","Ranking"],["conquistas","Conquistas"]]},
+  financas:{abas:[["contas","Contas"],["metas","Metas"]]}
+};
+function grupoDe(tab){for(const g in GRUPOS)if(GRUPOS[g].abas.some(a=>a[0]===tab))return g;return "casa"}
+function render(){
+  const v=document.getElementById("view");v.replaceChildren();
+  const grupo=grupoDe(S.tab);
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.grupo===grupo?"page":"false"));
+  const me=document.getElementById("meBtn");
+  if(S.eu){me.hidden=false;me.replaceChildren(avatar(S.eu),S.eu)}else me.hidden=true;
+  if(!S.db){
+    v.append(el("div",{class:"skeleton","aria-hidden":"true"},[1,2,3].map(()=>el("div",{class:"sk-card"}))));
+    return;
+  }
+  const abas=GRUPOS[grupo].abas;
+  if(abas.length>1)v.append(el("div",{class:"subtabs",role:"tablist"},abas.map(([k,n])=>el("button",{type:"button",class:"subtab",role:"tab","aria-selected":k===S.tab?"true":"false",onclick:()=>{S.tab=k;render();window.scrollTo(0,0)}},n))));
+  if(S.tab==="hoje")v.append(viewHoje());
+  if(S.tab==="placar")v.append(viewPlacar());
+  if(S.tab==="mural")v.append(viewMural());
+  if(window.VIEWS&&VIEWS[S.tab])v.append(VIEWS[S.tab]());
+}
+
+function cardTarefa(t,e){
+  const ind=individual(t);const quem=ind?null:pegaDe(t.id);const minha=quem&&quem===S.eu;const late=e.st==="atrasada";
+  const pts=t.pts*(late?2:1);const outro=!!(quem&&!minha);
+  let sub=t.freqTxt||(f=>f[0].toUpperCase()+f.slice(1))((FREQ[t.freq]||FREQ.semana).txt)+(t.freq==="3x"?", "+(e.semana||0)+" de 3":"");
+  if(ind)sub+=e.hoje&&e.hoje.length?". Hoje: "+e.hoje.join(", "):". Cada um a sua";
+  else if(quem)sub+=minha?". Você pegou":". "+quem+" pegou";
+  else if(e.ultimo)sub+=". Última vez: "+e.ultimo.quem+", "+quandoTxt(e.ultimo.quando);
+  const cor=CATCOR[t.cat]||CATCOR.casa;
+  const claim=ind||outro?null:el("button",{type:"button",class:"link",onclick:()=>pegar(t,minha)},minha?"Soltar":"Pegar pra mim");
+  const fiz=el("button",{type:"button",class:"fiz","aria-label":"Eu que fiz: "+t.nome+", "+pts+" pontos",disabled:outro,onclick:()=>carimbar(fiz,()=>abrirFiz(t,pts))},
+    el("span",{class:"fiz-n",text:"+"+pts}),el("span",{class:"fiz-s","aria-hidden":"true",text:"Eu que fiz"}));
+  return el("div",{class:"task"+(late?" late":"")+(minha?" mine":""),style:"--c:"+cor},
+    el("div",{class:"tmain"},
+      el("div",{class:"tcat"},CAT[t.cat]||"Casa"),
+      el("div",{class:"tname",text:t.nome}),
+      el("div",{class:"meta",text:sub}),
+      late?el("div",{class:"meta err",text:"Atrasada "+(e.dias-((FREQ[t.freq]||FREQ.semana).d))+" dia(s), vale o dobro"}):null,
+      claim?el("div",{class:"tlinks"},claim):null),
+    fiz);
+}
+function carimbar(b,depois){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){depois();return}
+  b.classList.add("on");setTimeout(()=>{b.classList.remove("on");depois()},520);
+}
+function viewHoje(){
+  const box=el("div");
+  if(!S.tarefas.length){box.append(el("p",{class:"note",text:"Nenhuma tarefa cadastrada ainda. Assim que a lista da casa for adicionada, ela aparece aqui."}));return box}
+  const ord=(a,b)=>b.pts-a.pts;
+  const atras=[],pend=[],ok=[];
+  for(const t of S.tarefas){const e=estadoTarefa(t);if(e.st==="feita")continue;(e.st==="atrasada"?atras:e.st==="pendente"?pend:ok).push([t,e])}
+  atras.sort((a,b)=>ord(a[0],b[0]));pend.sort((a,b)=>ord(a[0],b[0]));
+  const quandoDe=p=>p[1].ultimo?p[1].ultimo.quando:0;
+  const missao=pend.slice().sort((a,b)=>quandoDe(a)-quandoDe(b)||b[0].pts-a[0].pts)[0];
+  if(missao){box.append(el("section",{class:"bilhete"},el("div",{class:"bilhete-h"},el("b",{text:"Missão do dia"}),el("span",{text:missao[1].ultimo?"esperando desde "+quandoTxt(missao[1].ultimo.quando):"ninguém fez ainda"})),cardTarefa(missao[0],missao[1])))}
+  for(const [t,e] of missoesExtrasHoje()){
+    box.append(el("section",{class:"bilhete"},el("div",{class:"bilhete-h"},el("b",{text:"Missão extra de hoje"}),el("span",{text:e.ultimo?"feita":"lembrete"})),
+      e.ultimo?el("div",{class:"card"},avatar(e.ultimo.quem),el("div",{style:"flex:1;min-width:0"},el("div",{class:"tname",text:t.nome}),el("div",{class:"meta",text:e.ultimo.quem+" fez "+quandoTxt(e.ultimo.quando)})))
+      :cardTarefa(t,e)))}
+  const rank=p=>ORDEM_MANHA.includes(p[0].id)?0:HORARIO.includes(p[0].id)?1:2;
+  const resto=pend.filter(p=>p!==missao).sort((a,b)=>rank(a)-rank(b)||b[0].pts-a[0].pts);
+  if(atras.length)box.append(el("div",{class:"banner"},el("b",{text:String(atras.length)}),el("span",{text:atras.length===1?"tarefa atrasada valendo o dobro de pontos. Quem vai?":"tarefas atrasadas valendo o dobro de pontos. Quem vai?"})));
+  if(atras.length){box.append(el("h2",null,"Atrasadas",el("small",{text:"pontos em dobro"})));box.append(el("div",{class:"tasks"},atras.map(([t,e])=>cardTarefa(t,e))))}
+  box.append(el("h2",null,"Pra fazer hoje",el("small",{text:resto.length===1?"1 tarefa":resto.length+" tarefas"})));
+  const VER=6;
+  box.append(resto.length?el("div",{class:"tasks"},resto.slice(0,VER).map(([t,e])=>cardTarefa(t,e))):el("p",{class:"note",text:"Tudo em dia por hoje."}));
+  if(resto.length>VER){const d=el("details",null,el("summary",{text:"Mais "+(resto.length-VER)+" tarefas"}));d.append(el("div",{class:"tasks"},resto.slice(VER).map(([t,e])=>cardTarefa(t,e))));box.append(d)}
+  if(ok.length){const d=el("details",null,el("summary",{text:"Em dia ("+ok.length+")"}));
+    d.append(el("div",{class:"list done-list"},ok.map(([t,e])=>el("div",{class:"card"},avatar(e.ultimo.quem),
+      el("div",{style:"flex:1;min-width:0"},el("div",{class:"tname",text:t.nome}),el("div",{class:"meta",text:e.ultimo.quem+" fez "+quandoTxt(e.ultimo.quando)}))))));box.append(d)}
+  const sugs=S.sugestoes.filter(x=>x.status==="aberta").sort((a,b)=>a.quando-b.quando);
+  if(sugs.length){box.append(el("h2",null,"Sugestões em votação",el("small",{text:VOTOS_PRA_APROVAR+" votos viram tarefa"})));box.append(el("div",{class:"list"},sugs.map(cardSugestao)))}
+  box.append(el("div",{style:"padding-top:22px"},el("button",{type:"button",class:"btn",style:"width:100%",onclick:abrirSugestao},"Sugerir uma tarefa")));
+  return box;
+}
+function votosSug(x){return Object.keys(x.votos||{}).filter(k=>x.votos[k])}
+function cardSugestao(x){
+  const v=votosSug(x);const eu=S.eu&&x.votos&&x.votos[S.eu];const minha=x.quem===S.eu;
+  const acoes=[];
+  if(minha)acoes.push(el("button",{type:"button",class:"btn",onclick:()=>retirarSug(x)},"Retirar sugestão"));
+  else acoes.push(el("button",{type:"button",class:"btn claim"+(eu?" mine":""),disabled:!S.eu,onclick:()=>votarSug(x,!eu)},eu?"Aprovei ✓":"Aprovo"));
+  return el("div",{class:"card",style:"border-style:solid"},
+    el("div",{class:"row"},el("div",{class:"tname",text:x.nome}),el("div",{class:"pts",text:"+"+x.pts})),
+    el("div",{class:"meta"},el("span",{class:"chip",text:CAT[x.cat]||"Casa"}),el("span",{text:(FREQ[x.freq]||FREQ.semana).txt}),el("span",{text:"· sugerida por "+x.quem})),
+    el("div",{class:"meta",text:"Aprovaram ("+v.length+"/"+VOTOS_PRA_APROVAR+"): "+v.join(", ")}),
+    el("div",{class:"actions"},acoes));
+}
+function abrirSugestao(){
+  if(!S.eu){escolherPessoa();return}
+  const msg=el("div",{class:"err"});
+  const campo="font:inherit;width:100%;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)";
+  const nome=el("input",{id:"sug-nome",type:"text",maxlength:"60",placeholder:"Ex.: Limpar as janelas",style:campo});
+  const freq=el("select",{id:"sug-freq",style:campo},[["dia","Todo dia"],["3x","3x por semana"],["semana","1x por semana"],["unica","Só uma vez"]].map(([v,t])=>el("option",{value:v,selected:v==="semana"},t)));
+  const pts=el("select",{id:"sug-pts",style:campo},[3,5,8,10,15,20,30].map(n=>el("option",{value:String(n),selected:n===10},n+" pontos")));
+  const cat=el("select",{id:"sug-cat",style:campo},Object.entries(CAT).map(([v,t])=>el("option",{value:v,selected:v==="casa"},t)));
+  const lab=(f,t)=>el("label",{for:f,class:"meta",style:"font-weight:700",text:t});
+  const enviar=el("button",{type:"button",class:"btn stamp",onclick:async()=>{
+    const n=nome.value.trim();if(n.length<3){msg.textContent="Escreva o nome da tarefa.";return}
+    enviar.disabled=true;
+    const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+    try{await S.db.doc("sugestoes/"+id).set({nome:n,pts:Number(pts.value),freq:freq.value,cat:cat.value,quem:S.eu,quando:Date.now(),votos:{[S.eu]:true},status:"aberta"});fecharModal();toast("Sugestão enviada.",true)}
+    catch(e){enviar.disabled=false;msg.textContent=textoErro(e)}
+  }},"Sugerir");
+  modal(el("h3",{text:"Sugerir tarefa"}),el("p",{class:"note",style:"padding:0",text:"A família vota. Com "+VOTOS_PRA_APROVAR+" aprovações (a sua já conta) ela entra na lista."}),
+    lab("sug-nome","Tarefa"),nome,lab("sug-freq","De quanto em quanto tempo"),freq,lab("sug-pts","Quanto vale"),pts,lab("sug-cat","Tipo"),cat,msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),enviar));
+  nome.focus();
+}
+async function votarSug(x,ligar){
+  try{
+    await S.db.doc("sugestoes/"+x.id).update({["votos."+S.eu]:ligar});
+    const n=votosSug(x).filter(k=>k!==S.eu).length+(ligar?1:0);
+    if(ligar&&n>=VOTOS_PRA_APROVAR){
+      try{await S.db.doc("tarefas/sug-"+x.id).set({nome:x.nome,pts:x.pts,freq:x.freq,cat:x.cat})}catch(e){}
+      await S.db.doc("sugestoes/"+x.id).update({status:"aprovada"});toast("Nova tarefa aprovada.",true);
+    }
+  }catch(e){erroEscrita(e)}
+}
+async function retirarSug(x){try{await S.db.doc("sugestoes/"+x.id).update({status:"retirada"})}catch(e){erroEscrita(e)}}
+
+function placar(desde){
+  const tot={};PESSOAS.forEach(p=>tot[p]=0);const porCat={};
+  for(const f of S.feitos){if(f.quando<desde||!valido(f))continue;tot[f.quem]=(tot[f.quem]||0)+f.pts;
+    const c=f.cat||"casa";porCat[c]=porCat[c]||{};porCat[c][f.quem]=(porCat[c][f.quem]||0)+f.pts}
+  return{tot,porCat,lista:Object.entries(tot).sort((a,b)=>b[1]-a[1])};
+}
+function rankList(lista){
+  const max=Math.max(1,...lista.map(x=>x[1]));
+  return el("div",{class:"rank"},lista.map(([n,p],i)=>el("div",{class:"rk"+(i===0&&p>0?" first":"")},
+    el("div",{class:"pos",text:String(i+1)}),avatar(n),
+    el("div",{style:"min-width:0"},el("div",{style:"font-weight:800",text:n+(n===S.eu?" (você)":"")}),el("div",{class:"bar"},el("i",{style:"width:"+Math.round(p/max*100)+"%;background:"+(CORES[n]||"#667")}))),
+    el("div",{class:"pts",text:p+" pts"}))));
+}
+function viewPlacar(){
+  const box=el("div");const now=Date.now();
+  const sem=placar(weekStart(now)),mes=placar(monthStart(now));
+  box.append(el("h2",null,"Placar da semana",el("small",{text:"desde segunda"})),rankList(sem.lista));
+  const meds=[];
+  for(const [cat,titulo] of MEDALHAS){const c=sem.porCat[cat];if(!c)continue;const w=Object.entries(c).sort((a,b)=>b[1]-a[1])[0];meds.push(el("div",{class:"medal"},el("div",{class:"t",text:titulo}),el("div",{class:"w",text:w[0]+" · "+w[1]+" pts"})))}
+  const ativos=sem.lista.some(x=>x[1]>0);
+  if(ativos){const ult=sem.lista[sem.lista.length-1];meds.push(el("div",{class:"medal"},el("div",{class:"t",text:"Sofá de Ouro"}),el("div",{class:"w",text:ult[0]+" · só "+ult[1]+" pts"})))}
+  box.append(el("h2",null,"Medalhas da semana"));
+  box.append(meds.length?el("div",{class:"medals"},meds):el("p",{class:"note",text:"As medalhas aparecem quando alguém fizer a primeira tarefa da semana."}));
+  const mesNome=new Date(now).toLocaleDateString("pt-BR",{month:"long"});
+  box.append(el("h2",null,"Campeonato de "+mesNome));
+  const lider=mes.lista[0];
+  const inp=el("input",{id:"premio",type:"text",maxlength:"120",placeholder:"Ex.: escolhe a pizza de sábado",value:S.config.premio||""});
+  const salvar=el("button",{type:"button",class:"btn",onclick:async()=>{try{await S.db.doc("config/geral").set({premio:inp.value.trim()});toast("Prêmio salvo",true)}catch(e){erroEscrita(e)}}},"Salvar prêmio");
+  box.append(el("div",{class:"prize"},
+    el("div",{style:"font-weight:800",text:lider&&lider[1]>0?"Liderando: "+lider[0]+" com "+lider[1]+" pts":"Ninguém pontuou neste mês ainda"}),
+    el("label",{for:"premio",class:"meta",text:"Prêmio de quem ganhar o mês"}),inp,el("div",null,salvar)));
+  box.append(rankList(mes.lista));
+  return box;
+}
+
+function viewMural(){
+  const box=el("div");
+  const vistosG=new Set();
+  const fs=[...S.feitos].sort((a,b)=>b.quando-a.quando).filter(f=>{if(!f.grupo)return true;if(vistosG.has(f.grupo))return false;vistosG.add(f.grupo);return true}).slice(0,40);
+  box.append(el("h2",null,"Mural",el("small",{text:"acha que é mentira? conteste"})));
+  if(!fs.length){box.append(el("p",{class:"note",text:"Quando alguém marcar uma tarefa, a foto de comprovação aparece aqui."}));return box}
+  box.append(el("div",{class:"list feed"},fs.map(f=>{
+    const v=votos(f);const ok=valido(f);const eu=S.eu&&f.contra&&f.contra[S.eu];const eq=f.equipe&&f.equipe.length>1?f.equipe:[f.quem];const lenda=String(f.tarefa).startsWith("lenda-");
+    const fotoBox=el("div");
+    const ver=el("button",{type:"button",class:"btn",onclick:async()=>{ver.disabled=true;ver.textContent="Carregando…";try{const s=await S.db.doc("fotos/"+(f.foto||f.id)).get();const d=s.exists&&s.data();if(!d&&Date.now()-f.quando>DIAS_FOTO*DAY){ver.textContent="Foto apagada (mais de "+DIAS_FOTO+" dias)";return}if(d&&typeof d.img==="string"&&d.img.startsWith("data:image/")){const imgs=[];if(typeof d.antes==="string"&&d.antes.startsWith("data:image/"))imgs.push(el("div",{class:"meta",text:"Antes"}),el("img",{src:d.antes,alt:"Antes: "+f.nome}),el("div",{class:"meta",text:"Depois"}));imgs.push(el("img",{src:d.img,alt:"Foto de "+f.quem+": "+f.nome}));fotoBox.replaceChildren(...imgs);ver.remove()}else{ver.textContent="Sem foto"}}catch(e){ver.disabled=false;ver.textContent="Tentar de novo"}}},"Ver a prova");
+    const contest=eq.includes(S.eu)?null:el("button",{type:"button",class:"btn contest"+(eu?" on":""),disabled:!S.eu,onclick:()=>contestar(f,!eu)},(eu?"Retirar contestação":"Fez nada!")+" ("+v.length+"/"+votosPraAnular(f)+")");
+    const quemTxt=eq.length>1?eq.slice(0,-1).join(", ")+" e "+eq[eq.length-1]+" fizeram":f.quem+" fez";
+    return el("div",{class:"card"+(ok?"":" void")+(lenda?" lenda-card":"")},
+      el("div",{class:"row"},el("div",{style:"display:flex;gap:10px;align-items:center;min-width:0"},el("span",{style:"display:flex"},eq.map(n=>avatar(n))),el("div",{style:"min-width:0"},el("div",{class:"tname",text:quemTxt+": "+f.nome}),el("div",{class:"meta",text:quandoTxt(f.quando)}))),el("div",{class:"pts",text:ok?"+"+f.pts*eq.length:"0"})),
+      ok?null:el("div",{class:"tag-void",text:"Anulada pela família: "+v.join(", ")+" disseram que não fez."}),
+      ok&&v.length?el("div",{class:"meta",text:"Contestado por: "+v.join(", ")}):null,
+      fotoBox,el("div",{class:"actions"},ver,contest));
+  })));
+  return box;
+}
+
+/* ---------- modals ---------- */
+function fecharModal(){document.getElementById("modal").replaceChildren()}
+function modal(...kids){const o=el("div",{class:"overlay",onclick:e=>{if(e.target===o&&S.eu)fecharModal()}},el("div",{class:"sheet",role:"dialog","aria-modal":"true"},kids));document.getElementById("modal").replaceChildren(o);return o}
+function escolherPessoa(){
+  modal(el("h3",{text:"Quem é você?"}),el("p",{class:"note",style:"padding:0",text:"Escolha seu nome. Este celular vai lembrar de você."}),
+    el("div",{class:"people"},PESSOAS.map(p=>el("button",{type:"button",onclick:()=>{S.eu=p;try{localStorage.setItem("euquefiz.eu",p)}catch(e){}fecharModal();render()}},avatar(p),p))));
+}
+function comprimir(file,m=900,lim=200000){return new Promise((res,rej)=>{const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>{let w=img.naturalWidth,h=img.naturalHeight;const k=Math.min(1,m/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(img,0,0,w,h);URL.revokeObjectURL(url);let q=.7,d=c.toDataURL("image/jpeg",q);while(d.length>lim&&q>.3){q-=.1;d=c.toDataURL("image/jpeg",q)}res(d)};img.onerror=()=>{URL.revokeObjectURL(url);rej(new Error("img"))};img.src=url})}
+function abrirFiz(t,pts){
+  if(!S.eu){escolherPessoa();return}
+  let foto=null;
+  const prev=el("div");const msg=el("div",{class:"err"});
+  const confirmar=el("button",{type:"button",class:"btn stamp",disabled:true,onclick:async()=>{
+    confirmar.disabled=true;confirmar.textContent="Enviando…";
+    const id=Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+    try{
+      await S.db.doc("fotos/"+id).set({img:foto,quando:Date.now()});
+      await S.db.doc("feitos/"+id).set({tarefa:t.id,nome:t.nome,cat:t.cat||"casa",pts,quem:S.eu,quando:Date.now(),contra:{}});
+      if(t.freq==="unica")S.db.doc("tarefas/"+t.id).update({concluida:true}).catch(()=>{});
+      if(S.pegas[t.id])S.db.doc("pegas/"+t.id).delete().catch(()=>{});
+      fecharModal();toast("EU QUE FIZ.");
+    }catch(e){confirmar.disabled=false;confirmar.textContent="Eu que fiz";msg.textContent=textoErro(e)}
+  }},"Eu que fiz");
+  const inp=el("input",{id:"foto",type:"file",accept:"image/*",onchange:async()=>{const f=inp.files&&inp.files[0];if(!f)return;msg.textContent="";try{foto=await comprimir(f);prev.replaceChildren(el("img",{class:"preview",src:foto,alt:"Sua foto de comprovação"}));lbl.firstChild.textContent="Trocar foto";confirmar.disabled=false}catch(e){msg.textContent="Não deu pra ler essa foto. Tente outra."}}});
+  const lbl=el("label",{class:"pick",for:"foto"},"Tirar foto da prova",inp);
+  modal(el("h3",{text:t.nome}),el("p",{class:"note",style:"padding:0",text:"Mande uma foto mostrando que está feito (a pia limpa, o lixo na rua…). Vale +"+pts+" pts."}),
+    lbl,prev,msg,el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),confirmar));
+}
+
+/* ---------- writes ---------- */
+function textoErro(e){const c=e&&e.code;if(c==="permission-denied")return"O app recusou essa ação. Avise o Thiago.";if(c==="resource-exhausted")return"O limite grátis do dia acabou. Tente amanhã ou avise o Thiago.";return"Não consegui salvar agora. Verifique a internet e tente de novo."}
+function erroEscrita(e){toast(textoErro(e),true)}
+async function pegar(t,minha){
+  if(!S.eu){escolherPessoa();return}
+  try{if(minha)await S.db.doc("pegas/"+t.id).delete();else await S.db.doc("pegas/"+t.id).set({quem:S.eu,dia:hojeStr()})}catch(e){erroEscrita(e)}
+}
+async function contestar(f,ligar){
+  try{const grupo=f.grupo?S.feitos.filter(x=>x.grupo===f.grupo):[f];
+    for(const g of grupo)await S.db.doc("feitos/"+g.id).update({["contra."+S.eu]:ligar});if(ligar)toast("Contestado.",true)
+    const n=votos(f).filter(k=>k!==S.eu).length+(ligar?1:0);const t=S.tarefas.find(x=>x.id===f.tarefa);
+    if(t&&t.freq==="unica")S.db.doc("tarefas/"+t.id).update({concluida:n<votosPraAnular(f)}).catch(()=>{});
+    if(window.aoAnularLenda&&String(f.tarefa).startsWith("lenda-"))aoAnularLenda(f,n>=votosPraAnular(f));
+  }catch(e){erroEscrita(e)}
+}
+
+/* ---------- boot ---------- */
+document.getElementById("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-grupo]");if(!b)return;const g=b.dataset.grupo;if(grupoDe(S.tab)!==g)S.tab=GRUPOS[g].abas[0][0];render();window.scrollTo(0,0)});
+document.getElementById("meBtn").addEventListener("click",escolherPessoa);
+render();
+(async()=>{
+  const st=document.getElementById("status");
+  let db=null;
+  if(!window.firebase||firebaseConfig.apiKey==="COLE_AQUI"){st.textContent="O app ainda não foi configurado.";return}
+  try{firebase.initializeApp(firebaseConfig);db=firebase.firestore()}catch(e){st.textContent="Não consegui abrir o app. Recarregue a página.";return}
+  S.db=db;
+  const timer=setTimeout(()=>{st.textContent="Não consegui buscar as tarefas ainda. Confira a internet; vou continuar tentando."},10000);
+  const pronto=m=>{if(!m.fromCache){clearTimeout(timer);st.hidden=true}else if(S.tarefas.length)st.hidden=true};
+  const fail=()=>{clearTimeout(timer);st.hidden=false;st.textContent="Perdi a conexão com o app. Feche e abra o link de novo."};
+  let semeou=false;
+  db.collection("tarefas").onSnapshot(s=>{S.tarefas=s.docs.map(d=>({id:d.id,...d.data()})).filter(t=>!TAREFAS_REMOVIDAS.includes(t.id));pronto(s.metadata);render();
+    if(s.empty&&!s.metadata.fromCache&&!semeou){semeou=true;const b=db.batch();for(const id in TAREFAS_PADRAO){const [nome,pts,freq,cat]=TAREFAS_PADRAO[id];b.set(db.doc("tarefas/"+id),{nome,pts,freq,cat})}b.commit().catch(()=>{})}},fail);
+  db.collection("pegas").onSnapshot(s=>{const p={};s.docs.forEach(d=>p[d.id]=d.data());S.pegas=p;pronto(s.metadata);render()},fail);
+  const desde=Math.min(new Date(new Date().getFullYear(),new Date().getMonth()-1,1).getTime(),weekStart(Date.now())-28*DAY);
+  db.collection("feitos").where("quando",">=",desde).onSnapshot(s=>{S.feitos=s.docs.map(d=>({id:d.id,...d.data()}));pronto(s.metadata);render()},fail);
+  db.collection("sugestoes").where("status","==","aberta").onSnapshot(s=>{S.sugestoes=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{});
+  db.doc("config/geral").onSnapshot(s=>{S.config=s.exists?s.data():{};if(S.tab==="placar"&&document.activeElement&&document.activeElement.id==="premio")return;render()},()=>{});
+  if(!S.eu)escolherPessoa();
+  // limpa fotos com mais de DIAS_FOTO dias (os pontos continuam)
+  setTimeout(()=>{db.collection("fotos").where("quando","<",Date.now()-DIAS_FOTO*DAY).limit(20).get().then(s=>s.docs.forEach(d=>d.ref.delete().catch(()=>{}))).catch(()=>{})},5000);
+})();
+</script>
+<script>
+/* ===== Etapa 2: Contas, Mercado e Metas ===== */
+const DIAS_COMPROVANTE=365;
+const VOTOS_META=3; // meta vira ativa com 3 aprovações (quem sugeriu já conta)
+const CONTAS_PADRAO={luz:["Luz",10],agua:["Água",15],condominio:["Condomínio",5],internet:["Internet",20],gas:["Gás",25]};
+const MESES=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const MESES_LONGO=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const F={contas:[],pag:{},compras:[],metas:[],mes:mesStr(new Date()),booted:false};
+
+function mesStr(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")}
+function mesAdd(m,k){const [y,mm]=m.split("-").map(Number);return mesStr(new Date(y,mm-1+k,1))}
+function mesNome(m,longo){const [y,mm]=m.split("-").map(Number);return (longo?MESES_LONGO:MESES)[mm-1]+(longo?" de "+y:"")}
+function brl(c){return (c/100).toLocaleString("pt-BR",{style:"currency",currency:"BRL"})}
+function lerValor(txt){const t=String(txt).replace(/[^\d,.-]/g,"").replace(/\.(?=\d{3}(\D|$))/g,"").replace(",",".");const n=Math.round(parseFloat(t)*100);return isFinite(n)&&n>0&&n<1e9?n:null}
+function idPag(contaId,mes){return contaId+"_"+mes}
+function diasAte(dia,mes){const [y,mm]=mes.split("-").map(Number);const ult=new Date(y,mm,0).getDate();const v=new Date(y,mm-1,Math.min(dia,ult)).getTime();return Math.round((v-dayStart(Date.now()))/DAY)}
+function campoCss(){return "font:inherit;width:100%;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)"}
+function lab(f,t){return el("label",{for:f,class:"meta",style:"font-weight:700",text:t})}
+function totalContasMes(m){let t=0;for(const c of F.contas){const p=F.pag[idPag(c.id,m)];if(p&&p.pago&&p.valor)t+=p.valor}return t}
+function totalMercadoMes(m){return F.compras.filter(c=>c.mes===m).reduce((a,c)=>a+c.valor,0)}
+
+/* ---------- aba Contas ---------- */
+function seletorMes(){
+  const atual=mesStr(new Date());
+  return el("div",{class:"row",style:"margin-top:8px"},
+    el("button",{type:"button",class:"btn","aria-label":"Mês anterior",onclick:()=>{F.mes=mesAdd(F.mes,-1);render()}},"‹"),
+    el("div",{style:"font-weight:600;font-size:1.1rem",text:(t=>t[0].toUpperCase()+t.slice(1))(mesNome(F.mes,true))}),
+    el("button",{type:"button",class:"btn","aria-label":"Próximo mês",disabled:F.mes>=atual,onclick:()=>{F.mes=mesAdd(F.mes,1);render()}},"›"));
+}
+function sparkline(contaId){
+  const pts=[];for(let k=5;k>=0;k--){const m=mesAdd(F.mes,-k);const p=F.pag[idPag(contaId,m)];pts.push({m,v:p&&p.pago&&p.valor?p.valor:null})}
+  const vals=pts.filter(x=>x.v!=null).map(x=>x.v);if(vals.length<2)return null;
+  const W=120,H=28,max=Math.max(...vals),min=Math.min(...vals),rg=Math.max(1,max-min);
+  const xy=pts.map((x,i)=>x.v==null?null:[4+i*(W-8)/5,H-4-(x.v-min)/rg*(H-8)]);
+  const ns="http://www.w3.org/2000/svg";const svg=document.createElementNS(ns,"svg");
+  svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("width",W);svg.setAttribute("height",H);svg.setAttribute("aria-hidden","true");
+  const d=xy.filter(Boolean).map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" ");
+  const path=document.createElementNS(ns,"path");path.setAttribute("d",d);path.setAttribute("fill","none");path.setAttribute("stroke","var(--blue)");path.setAttribute("stroke-width","2");svg.append(path);
+  const last=xy.filter(Boolean).pop();const c=document.createElementNS(ns,"circle");c.setAttribute("cx",last[0]);c.setAttribute("cy",last[1]);c.setAttribute("r","3");c.setAttribute("fill","var(--blue)");svg.append(c);
+  return svg;
+}
+function cardConta(c){
+  const id=idPag(c.id,F.mes);const p=F.pag[id];const pago=p&&p.pago;
+  const dias=diasAte(c.venc,F.mes);
+  let estado,cor;
+  if(pago){estado="Paga por "+p.quem;cor="var(--ok)"}
+  else if(dias<0){estado="Atrasada há "+(-dias)+" dia(s)";cor="var(--late)"}
+  else if(dias<=5){estado=dias===0?"Vence hoje":"Vence em "+dias+" dia(s)";cor="#C98A00"}
+  else{estado="Vence dia "+c.venc;cor="var(--muted)"}
+  const ant=F.pag[idPag(c.id,mesAdd(F.mes,-1))];
+  let comp=null;
+  if(pago&&p.valor&&ant&&ant.pago&&ant.valor){const pct=Math.round((p.valor-ant.valor)/ant.valor*100);
+    comp=el("span",{style:"font-weight:800;color:"+(pct>0?"var(--late)":"var(--ok)"),text:(pct>0?"↑ ":pct<0?"↓ ":"= ")+Math.abs(pct)+"% vs "+mesNome(mesAdd(F.mes,-1))})}
+  const quem=p&&!pago?p.quem:null;const meu=quem===S.eu;
+  const acoes=[];
+  if(!pago){
+    acoes.push(el("button",{type:"button",class:"btn claim"+(meu?" mine":""),disabled:!!(quem&&!meu),onclick:()=>pegarConta(c,meu)},meu?"Eu pago ✓":quem?quem+" vai pagar":"Essa eu pago"));
+    acoes.push(el("button",{type:"button",class:"btn stamp",disabled:!!(quem&&!meu),onclick:()=>abrirPagamento(c)},"Paguei"));
+  }else{
+    acoes.push(el("button",{type:"button",class:"btn",onclick:e=>verComprovante(id,e.currentTarget,fotoBox)},"Ver comprovante"));
+    acoes.push(el("button",{type:"button",class:"btn",onclick:()=>abrirPagamento(c,p)},"Corrigir"));
+  }
+  const fotoBox=el("div");
+  return el("div",{class:"card",style:"box-shadow:inset 4px 0 0 "+cor},
+    el("div",{class:"row"},el("div",{class:"tname",text:c.nome}),el("div",{class:"pts",style:"font-size:1.15rem",text:pago&&p.valor?brl(p.valor):"—"})),
+    el("div",{class:"meta"},el("span",{style:"font-weight:800;color:"+cor,text:estado}),comp),
+    sparkline(c.id),fotoBox,el("div",{class:"actions"},acoes));
+}
+async function verComprovante(id,btn,box){
+  btn.disabled=true;btn.textContent="Carregando…";
+  try{const s=await S.db.doc("comprovantes/"+id).get();const d=s.exists&&s.data();
+    if(d&&typeof d.img==="string"&&d.img.startsWith("data:image/")){box.replaceChildren(el("img",{src:d.img,alt:"Comprovante",style:"border-radius:10px;width:100%"}));btn.remove()}
+    else btn.textContent="Sem comprovante"}
+  catch(e){btn.disabled=false;btn.textContent="Tentar de novo"}
+}
+function viewContas(){
+  const box=el("div");
+  const m=new Date().getMonth();
+  if(m===11||m===10&&new Date().getDate()>=25)box.append(el("div",{class:"banner aviso"},el("span",{text:"Fim de ano: comprovantes com mais de 12 meses são apagados. Baixe todos os comprovantes de "+new Date().getFullYear()+" no botão lá embaixo."})));
+  box.append(seletorMes());
+  const ativas=F.contas.filter(c=>c.ativa!==false).sort((a,b)=>a.venc-b.venc);
+  const pagas=ativas.filter(c=>F.pag[idPag(c.id,F.mes)]?.pago).length;
+  box.append(el("h2",null,"Contas do mês",el("small",{text:pagas+" de "+ativas.length+" pagas · "+brl(totalContasMes(F.mes))})));
+  box.append(ativas.length?el("div",{class:"list"},ativas.map(cardConta)):el("p",{class:"note",text:"Nenhuma conta cadastrada ainda."}));
+  box.append(el("div",{style:"padding-top:10px"},el("button",{type:"button",class:"btn",style:"width:100%;border-style:solid;padding:12px",onclick:()=>editarContas()},"Adicionar ou editar contas")));
+  box.append(viewMercado());
+  box.append(el("h2",null,"Comprovantes"));
+  box.append(el("p",{class:"note",style:"padding-top:0",text:"Comprovantes e notas ficam guardados por 12 meses. Baixe tudo de vez em quando pra ter uma cópia."}));
+  const ano=new Date().getFullYear();
+  const bt=el("button",{type:"button",class:"btn",style:"width:100%;padding:12px",onclick:()=>baixarTudo(ano,bt)},"Baixar todos os comprovantes de "+ano+" (.zip)");
+  box.append(bt);
+  return box;
+}
+
+/* ---------- Mercado ---------- */
+function viewMercado(){
+  const box=el("div");
+  const doMes=F.compras.filter(c=>c.mes===F.mes).sort((a,b)=>b.quando-a.quando);
+  const total=doMes.reduce((a,c)=>a+c.valor,0);
+  box.append(el("h2",null,"Mercado",el("small",{text:doMes.length+" compra(s) · "+brl(total)})));
+  const ant=totalMercadoMes(mesAdd(F.mes,-1));
+  if(ant&&total)box.append(el("div",{class:"meta",style:"margin-bottom:8px"},el("span",{text:"Mês anterior: "+brl(ant)})));
+  box.append(el("button",{type:"button",class:"btn stamp",style:"width:100%;margin-bottom:10px",onclick:()=>abrirCompra()},"Registrar compra"));
+  if(total){
+    const porPessoa=PESSOAS.map(n=>[n,doMes.filter(c=>c.quem===n).reduce((a,c)=>a+c.valor,0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+    const max=Math.max(...porPessoa.map(x=>x[1]));
+    box.append(el("div",{class:"rank",style:"margin-bottom:10px"},porPessoa.map(([n,v])=>el("div",{class:"rk",style:"grid-template-columns:34px 1fr auto"},avatar(n),
+      el("div",{style:"min-width:0"},el("div",{style:"font-weight:800",text:n}),el("div",{class:"bar"},el("i",{style:"width:"+Math.round(v/max*100)+"%"}))),
+      el("div",{class:"pts",style:"font-size:1.05rem",text:brl(v)})))));
+  }
+  box.append(el("div",{class:"list done-list"},doMes.map(c=>{
+    const fotoBox=el("div");
+    const ver=el("button",{type:"button",class:"btn",onclick:()=>verComprovante("compra-"+c.id,ver,fotoBox)},"Nota");
+    const apagar=c.quem===S.eu?el("button",{type:"button",class:"btn",onclick:()=>apagarCompra(c,apagar)},"Apagar"):null;
+    return el("div",{class:"card",style:"flex-direction:column;align-items:stretch"},
+      el("div",{class:"row"},el("div",{style:"display:flex;gap:10px;align-items:center;min-width:0"},avatar(c.quem),
+        el("div",{style:"min-width:0"},el("div",{class:"tname",text:c.local||"Compra"}),el("div",{class:"meta",text:c.quem+" · "+quandoTxt(c.quando)}))),
+        el("div",{class:"pts",style:"font-size:1.05rem",text:brl(c.valor)})),
+      fotoBox,el("div",{class:"actions"},ver,apagar));
+  })));
+  return box;
+}
+async function apagarCompra(c,btn){
+  if(btn.dataset.ok!=="1"){btn.dataset.ok="1";btn.textContent="Toque de novo pra apagar";setTimeout(()=>{if(btn.isConnected){btn.dataset.ok="";btn.textContent="Apagar"}},4000);return}
+  try{await S.db.doc("compras/"+c.id).delete();S.db.doc("comprovantes/compra-"+c.id).delete().catch(()=>{});toast("Compra apagada",true)}catch(e){erroEscrita(e)}
+}
+
+/* ---------- formulários ---------- */
+function formFoto(msg,onFoto,texto){
+  const prev=el("div");
+  const inp=el("input",{id:"comp-foto",type:"file",accept:"image/*",onchange:async()=>{const f=inp.files&&inp.files[0];if(!f)return;msg.textContent="";
+    try{const d=await comprimir(f,1400,350000);onFoto(d);prev.replaceChildren(el("img",{class:"preview",src:d,alt:"Foto do comprovante"}));lbl.firstChild.textContent="Trocar foto"}
+    catch(e){msg.textContent="Não deu pra ler essa foto. Tente outra."}}});
+  const lbl=el("label",{class:"pick",for:"comp-foto"},texto,inp);
+  return [lbl,prev];
+}
+function abrirPagamento(c,p){
+  if(!S.eu){escolherPessoa();return}
+  let foto=null;const msg=el("div",{class:"err"});
+  const valor=el("input",{id:"pag-valor",type:"text",inputmode:"decimal",placeholder:"Ex.: 189,90",style:campoCss(),value:p&&p.valor?(p.valor/100).toFixed(2).replace(".",","):""});
+  const [lbl,prev]=formFoto(msg,d=>foto=d,p?"Trocar a foto do comprovante (opcional)":"Foto do comprovante");
+  const id=idPag(c.id,F.mes);
+  const ok=el("button",{type:"button",class:"btn stamp",onclick:async()=>{
+    const v=lerValor(valor.value);if(!v){msg.textContent="Digite o valor pago, tipo 189,90.";return}
+    if(!foto&&!p){msg.textContent="Coloque a foto do comprovante.";return}
+    ok.disabled=true;ok.textContent="Enviando…";
+    try{
+      if(foto)await S.db.doc("comprovantes/"+id).set({img:foto,quando:Date.now()});
+      await S.db.doc("pagamentos/"+id).set({conta:c.id,mes:F.mes,quem:p?p.quem:S.eu,valor:v,pago:true,pagoEm:p&&p.pagoEm||Date.now()});
+      fecharModal();toast(p?"Corrigido":"Paguei",!!p);
+    }catch(e){ok.disabled=false;ok.textContent="Salvar";msg.textContent=textoErro(e)}
+  }},p?"Salvar":"Paguei");
+  modal(el("h3",{text:c.nome+" · "+mesNome(F.mes,true)}),lab("pag-valor","Valor pago (R$)"),valor,lbl,prev,msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),ok));
+  valor.focus();
+}
+async function pegarConta(c,meu){
+  if(!S.eu){escolherPessoa();return}
+  const id=idPag(c.id,F.mes);
+  try{if(meu)await S.db.doc("pagamentos/"+id).delete();else await S.db.doc("pagamentos/"+id).set({conta:c.id,mes:F.mes,quem:S.eu,pago:false})}catch(e){erroEscrita(e)}
+}
+function abrirCompra(){
+  if(!S.eu){escolherPessoa();return}
+  let foto=null;const msg=el("div",{class:"err"});
+  const valor=el("input",{id:"cmp-valor",type:"text",inputmode:"decimal",placeholder:"Ex.: 236,45",style:campoCss()});
+  const local=el("input",{id:"cmp-local",type:"text",maxlength:"40",placeholder:"Ex.: Atacadão (opcional)",style:campoCss()});
+  const [lbl,prev]=formFoto(msg,d=>foto=d,"Foto da nota");
+  const ok=el("button",{type:"button",class:"btn stamp",onclick:async()=>{
+    const v=lerValor(valor.value);if(!v){msg.textContent="Digite o valor da compra, tipo 236,45.";return}
+    if(!foto){msg.textContent="Coloque a foto da nota.";return}
+    ok.disabled=true;ok.textContent="Enviando…";
+    const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+    const agora=new Date();const mes=F.mes===mesStr(agora)?F.mes:mesStr(agora);
+    try{await S.db.doc("comprovantes/compra-"+id).set({img:foto,quando:Date.now()});
+      await S.db.doc("compras/"+id).set({quem:S.eu,valor:v,local:local.value.trim(),quando:Date.now(),mes});
+      F.mes=mes;fecharModal();toast("Compra registrada",true)}
+    catch(e){ok.disabled=false;ok.textContent="Registrar";msg.textContent=textoErro(e)}
+  }},"Registrar");
+  modal(el("h3",{text:"Registrar compra do mercado"}),lab("cmp-valor","Valor (R$)"),valor,lab("cmp-local","Onde"),local,lbl,prev,msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),ok));
+  valor.focus();
+}
+function editarContas(){
+  if(!S.eu){escolherPessoa();return}
+  const msg=el("div",{class:"err"});
+  const linhas=F.contas.slice().sort((a,b)=>a.venc-b.venc).map(c=>{
+    const n=el("input",{type:"text",maxlength:"40",value:c.nome,"aria-label":"Nome da conta",style:campoCss()});
+    const d=el("input",{type:"number",min:"1",max:"31",value:String(c.venc),"aria-label":"Dia do vencimento",style:campoCss()+";width:80px"});
+    const a=el("input",{type:"checkbox",checked:c.ativa!==false,"aria-label":"Ativa"});
+    return {c,n,d,a,row:el("div",{style:"display:grid;grid-template-columns:1fr 80px auto;gap:8px;align-items:center"},n,d,el("label",{class:"meta",style:"display:flex;gap:4px;align-items:center"},a,"ativa"))};
+  });
+  const nn=el("input",{type:"text",maxlength:"40",placeholder:"Nova conta (ex.: Celular)","aria-label":"Nova conta",style:campoCss()});
+  const nd=el("input",{type:"number",min:"1",max:"31",placeholder:"Dia","aria-label":"Dia do vencimento da nova conta",style:campoCss()+";width:80px"});
+  const ok=el("button",{type:"button",class:"btn stamp",onclick:async()=>{
+    ok.disabled=true;msg.textContent="";
+    try{
+      for(const l of linhas){const nome=l.n.value.trim(),venc=Math.min(31,Math.max(1,parseInt(l.d.value,10)||1)),ativa=l.a.checked;
+        if(nome&&(nome!==l.c.nome||venc!==l.c.venc||ativa!==(l.c.ativa!==false)))await S.db.doc("contas/"+l.c.id).set({nome,venc,ativa})}
+      const nome=nn.value.trim();
+      if(nome){const venc=Math.min(31,Math.max(1,parseInt(nd.value,10)||10));const id=nome.toLowerCase().normalize("NFD").replace(/[^\w]+/g,"-").replace(/^-|-$/g,"").slice(0,30)||"conta";
+        await S.db.doc("contas/"+id+"-"+Date.now().toString(36)).set({nome,venc,ativa:true})}
+      fecharModal();toast("Contas salvas",true);
+    }catch(e){ok.disabled=false;msg.textContent=textoErro(e)}
+  }},"Salvar");
+  modal(el("h3",{text:"Contas da casa"}),el("p",{class:"note",style:"padding:0",text:"Nome e dia do vencimento. Desmarque \"ativa\" pra esconder uma conta que não existe mais."}),
+    el("div",{style:"display:flex;flex-direction:column;gap:8px"},linhas.map(l=>l.row)),
+    el("div",{style:"display:grid;grid-template-columns:1fr 80px;gap:8px"},nn,nd),msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),ok));
+}
+
+/* ---------- Metas ---------- */
+function progressoMeta(m){
+  if(m.tipo==="mercado"||m.tipo==="contas"){const atual=mesStr(new Date());const gasto=m.tipo==="mercado"?totalMercadoMes(atual):totalContasMes(atual);return {gasto,alvo:m.alvo}}
+  return null;
+}
+function cardMeta(m){
+  const v=Object.keys(m.votos||{}).filter(k=>m.votos[k]);const eu=S.eu&&m.votos&&m.votos[S.eu];const minha=m.quem===S.eu;
+  const tipoTxt=m.tipo==="mercado"?"Limite de mercado por mês":m.tipo==="contas"?"Limite das contas por mês":"Meta livre";
+  const kids=[el("div",{class:"row"},el("div",{class:"tname",text:m.titulo}),m.alvo?el("div",{class:"pts",style:"font-size:1.05rem",text:brl(m.alvo)}):null),
+    el("div",{class:"meta"},el("span",{class:"chip",text:tipoTxt}),el("span",{text:"· sugerida por "+m.quem}))];
+  const acoes=[];
+  if(m.status==="aberta"){
+    kids.push(el("div",{class:"meta",text:"Aprovaram ("+v.length+"/"+VOTOS_META+"): "+v.join(", ")}));
+    if(minha)acoes.push(el("button",{type:"button",class:"btn",onclick:()=>statusMeta(m,"retirada")},"Retirar sugestão"));
+    else acoes.push(el("button",{type:"button",class:"btn claim"+(eu?" mine":""),disabled:!S.eu,onclick:()=>votarMeta(m,!eu)},eu?"Aprovei ✓":"Aprovo"));
+  }else{
+    const p=progressoMeta(m);
+    if(p&&p.alvo){const pct=Math.round(p.gasto/p.alvo*100);const estourou=p.gasto>p.alvo;
+      kids.push(el("div",null,el("div",{class:"meta",text:"Neste mês: "+brl(p.gasto)+" de "+brl(p.alvo)+(estourou?" (passou "+brl(p.gasto-p.alvo)+")":" (sobram "+brl(p.alvo-p.gasto)+")")}),
+        el("div",{class:"bar",style:"height:12px"},el("i",{style:"width:"+Math.min(100,pct)+"%;background:"+(estourou?"var(--late)":pct>85?"#C98A00":"var(--ok)")}))));
+    }
+    acoes.push(el("button",{type:"button",class:"link",onclick:()=>confirmarEncerrar(m)},"Encerrar meta"));
+  }
+  return el("div",{class:"card",style:m.status==="aberta"?"border-style:solid":""},kids,el("div",{class:"actions"},acoes));
+}
+function viewMetas(){
+  const box=el("div");
+  const ativas=F.metas.filter(m=>m.status==="ativa"),abertas=F.metas.filter(m=>m.status==="aberta"),feitas=F.metas.filter(m=>m.status==="concluida");
+  box.append(el("h2",null,"Metas de economia"));
+  box.append(ativas.length?el("div",{class:"list"},ativas.map(cardMeta)):el("p",{class:"note",text:"Nenhuma meta ativa ainda. Sugira a primeira."}));
+  if(abertas.length){box.append(el("h2",null,"Em votação",el("small",{text:VOTOS_META+" votos ativam"})));box.append(el("div",{class:"list"},abertas.map(cardMeta)))}
+  box.append(el("div",{style:"padding-top:16px"},el("button",{type:"button",class:"btn stamp",style:"width:100%;padding:12px",onclick:abrirSugerirMeta},"Sugerir meta")));
+  if(feitas.length){const d=el("details",null,el("summary",{text:"Encerradas ("+feitas.length+")"}));d.append(el("div",{class:"list done-list"},feitas.map(m=>el("div",{class:"card"},el("div",{class:"tname",style:"flex:1",text:m.titulo}),el("button",{type:"button",class:"link",onclick:()=>statusMeta(m,"ativa")},"Reativar")))));box.append(d)}
+  return box;
+}
+function abrirSugerirMeta(){
+  if(!S.eu){escolherPessoa();return}
+  const msg=el("div",{class:"err"});
+  const titulo=el("input",{id:"meta-titulo",type:"text",maxlength:"60",placeholder:"Ex.: Gastar menos no mercado",style:campoCss()});
+  const tipo=el("select",{id:"meta-tipo",style:campoCss()},[["mercado","Limite de mercado por mês"],["contas","Limite das contas por mês"],["outra","Outra (juntar pra algo, cortar gasto...)"]].map(([v,t])=>el("option",{value:v},t)));
+  const alvo=el("input",{id:"meta-alvo",type:"text",inputmode:"decimal",placeholder:"Ex.: 1.200,00",style:campoCss()});
+  const ok=el("button",{type:"button",class:"btn stamp",onclick:async()=>{
+    const t=titulo.value.trim();if(t.length<3){msg.textContent="Escreva a meta.";return}
+    const a=alvo.value.trim()?lerValor(alvo.value):null;
+    if(tipo.value!=="outra"&&!a){msg.textContent="Pra esse tipo, coloque o valor limite por mês.";return}
+    ok.disabled=true;const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+    try{await S.db.doc("metas/"+id).set({titulo:t,tipo:tipo.value,alvo:a||0,quem:S.eu,quando:Date.now(),votos:{[S.eu]:true},status:"aberta"});fecharModal();toast("Meta sugerida.",true)}
+    catch(e){ok.disabled=false;msg.textContent=textoErro(e)}
+  }},"Sugerir");
+  modal(el("h3",{text:"Sugerir meta"}),el("p",{class:"note",style:"padding:0",text:"Com "+VOTOS_META+" aprovações (a sua já conta) a meta fica ativa. Metas de limite acompanham os gastos do mês sozinhas."}),
+    lab("meta-titulo","Meta"),titulo,lab("meta-tipo","Tipo"),tipo,lab("meta-alvo","Valor (R$)"),alvo,msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),ok));
+  titulo.focus();
+}
+async function votarMeta(m,ligar){
+  try{await S.db.doc("metas/"+m.id).update({["votos."+S.eu]:ligar});
+    const n=Object.keys(m.votos||{}).filter(k=>m.votos[k]&&k!==S.eu).length+(ligar?1:0);
+    if(ligar&&n>=VOTOS_META){await S.db.doc("metas/"+m.id).update({status:"ativa"});toast("Meta ativada.",true)}
+  }catch(e){erroEscrita(e)}
+}
+function confirmarEncerrar(m){
+  modal(el("h3",{text:"Encerrar esta meta?"}),el("p",{class:"note",style:"padding:0",text:"\u201c"+m.titulo+"\u201d sai das metas ativas e vai para Encerradas. Dá pra reativar depois."}),
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Manter ativa"),
+      el("button",{type:"button",class:"btn stamp",onclick:()=>{fecharModal();statusMeta(m,"concluida")}},"Encerrar")));
+}
+async function statusMeta(m,st){try{await S.db.doc("metas/"+m.id).update({status:st})}catch(e){erroEscrita(e)}}
+
+/* ---------- baixar comprovantes ---------- */
+async function baixarTudo(ano,bt){
+  if(!window.JSZip){toast("Não consegui carregar o compactador. Recarregue a página.",true);return}
+  bt.disabled=true;const txt=bt.textContent;
+  try{
+    const ini=new Date(ano,0,1).getTime(),fim=new Date(ano+1,0,1).getTime();
+    const s=await S.db.collection("comprovantes").where("quando",">=",ini).where("quando","<",fim).get();
+    if(s.empty){toast("Nenhum comprovante de "+ano+" ainda.",true);return}
+    const [pagS,cmpS]=await Promise.all([S.db.collection("pagamentos").where("mes",">=",ano+"-01").where("mes","<=",ano+"-12").get(),S.db.collection("compras").where("quando",">=",ini).where("quando","<",fim).get()]);
+    const pags={},cmps={};pagS.docs.forEach(d=>pags[d.id]=d.data());cmpS.docs.forEach(d=>cmps[d.id]=d.data());
+    const nomeConta=id=>(F.contas.find(c=>c.id===id)||{}).nome||id;
+    const limpa=t=>String(t).replace(/\u00a0/g," ").replace(/[\\/:*?"<>|]+/g,"-").trim();
+    const zip=new JSZip();let i=0;
+    for(const d of s.docs){i++;bt.textContent="Preparando "+i+"/"+s.size+"…";
+      const x=d.data();if(typeof x.img!=="string")continue;let nome;
+      if(d.id.startsWith("compra-")){const c=cmps[d.id.slice(7)];const dt=new Date(x.quando);
+        nome="Mercado/"+limpa(dt.toISOString().slice(0,10)+" "+(c?(c.local||"compra")+" - "+c.quem+" - "+brl(c.valor):"compra")+" "+d.id.slice(-4))+".jpg"}
+      else{const p=pags[d.id];const [cid,mes]=d.id.split("_");nome="Contas/"+limpa((mes||"")+" "+nomeConta(cid)+(p?" - "+p.quem+(p.valor?" - "+brl(p.valor):""):""))+".jpg"}
+      zip.file(nome,x.img.split(",")[1],{base64:true});
+    }
+    const blob=await zip.generateAsync({type:"blob"});
+    const a=el("a",{href:URL.createObjectURL(blob),download:"comprovantes-"+ano+".zip"});document.body.append(a);a.click();a.remove();
+    toast("Download iniciado",true);
+  }catch(e){toast("Não consegui baixar agora. Tente de novo.",true)}
+  finally{bt.disabled=false;bt.textContent=txt}
+}
+
+/* ---------- boot ---------- */
+function bootFinancas(db){
+  if(F.booted)return;F.booted=true;
+  let semeou=false;
+  db.collection("contas").onSnapshot(s=>{F.contas=s.docs.map(d=>({id:d.id,...d.data()}));
+    if(s.empty&&!s.metadata.fromCache&&!semeou){semeou=true;const b=db.batch();for(const id in CONTAS_PADRAO){const [nome,venc]=CONTAS_PADRAO[id];b.set(db.doc("contas/"+id),{nome,venc,ativa:true})}b.commit().catch(()=>{})}
+    if(S.tab==="contas")render()},()=>{});
+  const desde=mesAdd(mesStr(new Date()),-13);
+  db.collection("pagamentos").where("mes",">=",desde).onSnapshot(s=>{const p={};s.docs.forEach(d=>p[d.id]=d.data());F.pag=p;if(S.tab==="contas"||S.tab==="metas")render()},()=>{});
+  db.collection("compras").where("mes",">=",desde).onSnapshot(s=>{F.compras=s.docs.map(d=>({id:d.id,...d.data()}));if(S.tab==="contas"||S.tab==="metas")render()},()=>{});
+  db.collection("metas").onSnapshot(s=>{F.metas=s.docs.map(d=>({id:d.id,...d.data()}));if(S.tab==="metas")render()},()=>{});
+  setTimeout(()=>{db.collection("comprovantes").where("quando","<",Date.now()-DIAS_COMPROVANTE*DAY).limit(20).get().then(s=>s.docs.forEach(d=>d.ref.delete().catch(()=>{}))).catch(()=>{})},7000);
+}
+window.VIEWS={contas:viewContas,metas:viewMetas};
+if(S.db)bootFinancas(S.db);
+render();
+</script>
+<script>
+/* ===== Fase 3: Conquistas ===== */
+const INICIO_CONQUISTAS=new Date(2026,10,28).getTime(); // só conta o que foi feito a partir de 28/11/2026
+const C={lista:[],titulos:{},carregou:false,timer:null};
+
+function feitosValidos(quem){return S.feitos.filter(f=>f.quando>=INICIO_CONQUISTAS&&valido(f)&&(!quem||f.quem===quem))}
+function diaKey(t){const d=new Date(t);return d.getFullYear()+"-"+d.getMonth()+"-"+d.getDate()}
+function maiorSequencia(ts){const dias=[...new Set(ts.map(t=>dayStart(t)))].sort((a,b)=>a-b);let best=0,run=0,prev=null;for(const d of dias){run=prev!=null&&Math.round((d-prev)/DAY)===1?run+1:1;best=Math.max(best,run);prev=d}return best}
+function pontosEntre(ini,fim){const t={};PESSOAS.forEach(p=>t[p]=0);for(const f of S.feitos)if(f.quando>=ini&&f.quando<fim&&valido(f))t[f.quem]+=f.pts;return t}
+
+const CONQUISTAS=[
+ {id:"cama1",icone:"🛏️",nome:"Não fez mais que sua obrigação!",desc:"Arrumou a própria cama pela primeira vez.",ok:p=>feitosValidos(p).some(f=>f.tarefa==="cama")},
+ {id:"cama30",icone:"🛌",nome:"Hotel 5 estrelas",desc:"Arrumou a cama 30 dias seguidos.",ok:p=>maiorSequencia(feitosValidos(p).filter(f=>f.tarefa==="cama").map(f=>f.quando))>=30},
+ {id:"louca10",icone:"🍽️",nome:"Pia Zero",desc:"Lavou a louça 10 vezes.",ok:p=>feitosValidos(p).filter(f=>f.tarefa==="lavar-louca").length>=10},
+ {id:"banheiro5",icone:"🚽",nome:"Herói Sem Capa",desc:"Limpou o banheiro 5 vezes.",ok:p=>feitosValidos(p).filter(f=>f.tarefa==="banheiro").length>=5},
+ {id:"pet20",icone:"🐶",nome:"Pet Approved",desc:"Cuidou do pet 20 vezes.",ok:p=>feitosValidos(p).filter(f=>f.cat==="pet").length>=20},
+ {id:"atrasada",icone:"🦸",nome:"Salvou o Dia",desc:"Fez uma tarefa atrasada.",ok:p=>feitosValidos(p).some(f=>{const t=S.tarefas.find(x=>x.id===f.tarefa);return t&&f.pts>t.pts})},
+ {id:"madrugador",icone:"🌅",nome:"Madrugador",desc:"Marcou uma tarefa antes das 7h.",ok:p=>feitosValidos(p).some(f=>new Date(f.quando).getHours()<7)},
+ {id:"maratona",icone:"🔥",nome:"Maratona",desc:"Fez 5 tarefas no mesmo dia.",ok:p=>{const c={};for(const f of feitosValidos(p)){const k=diaKey(f.quando);c[k]=(c[k]||0)+1}return Object.values(c).some(n=>n>=5)}},
+ {id:"dono",icone:"👑",nome:"Dono da Casa",desc:"Ganhou o campeonato do mês.",ok:p=>{const ini=new Date(new Date().getFullYear(),new Date().getMonth()-1,1).getTime(),fim=monthStart(Date.now());if(fim<=INICIO_CONQUISTAS)return false;const t=pontosEntre(Math.max(ini,INICIO_CONQUISTAS),fim);const max=Math.max(...Object.values(t));return max>0&&t[p]===max}},
+ {id:"sofa3",icone:"🛋️",nome:"Sofá de Ouro Vitalício",desc:"Ficou em último 3 semanas seguidas.",ok:p=>{let s=0;const ws=weekStart(Date.now());for(let k=1;k<=3;k++){const ini=ws-k*7*DAY,fim=ini+7*DAY;if(ini<INICIO_CONQUISTAS)return false;const t=pontosEntre(ini,fim);const vals=Object.values(t);const min=Math.min(...vals);if(vals.every(v=>v===0)||t[p]!==min)return false;s++}return s===3}},
+ {id:"detetive",icone:"🕵️",nome:"Detetive",desc:"Contestou uma tarefa que acabou anulada.",ok:p=>S.feitos.some(f=>f.quando>=INICIO_CONQUISTAS&&!valido(f)&&f.contra&&f.contra[p])},
+ {id:"pinoquio",icone:"🤥",nome:"Pinóquio",desc:"Teve uma tarefa anulada pela família.",ok:p=>S.feitos.some(f=>f.quando>=INICIO_CONQUISTAS&&!valido(f)&&f.quem===p)},
+ {id:"iluminado",icone:"💡",nome:"Iluminado",desc:"Pagou a luz antes do vencimento.",ok:p=>{if(typeof F==="undefined")return false;const luz=F.contas.find(c=>c.id==="luz");if(!luz)return false;
+   return Object.values(F.pag).some(x=>x.conta==="luz"&&x.pago&&x.quem===p&&x.pagoEm>=INICIO_CONQUISTAS&&(()=>{const [y,m]=x.mes.split("-").map(Number);const ult=new Date(y,m,0).getDate();return x.pagoEm<new Date(y,m-1,Math.min(luz.venc,ult)).getTime()})())}},
+ {id:"contador",icone:"🧾",nome:"Contador Oficial",desc:"Registrou 10 compras com nota.",ok:p=>typeof F!=="undefined"&&F.compras.filter(c=>c.quem===p&&c.quando>=INICIO_CONQUISTAS).length>=10},
+];
+const CQ={};CONQUISTAS.forEach(c=>CQ[c.id]=c);
+
+function temConquista(p,id){return C.lista.some(x=>x.quem===p&&x.ach===id)}
+function conquistasDe(p){return C.lista.filter(x=>x.quem===p)}
+
+/* ---------- verificação ---------- */
+function agendarVerificacao(){clearTimeout(C.timer);C.timer=setTimeout(verificar,1500)}
+async function verificar(){
+  if(!S.db||!C.carregou||!S.tarefas.length)return;
+  for(const p of PESSOAS)for(const c of CONQUISTAS){
+    if(temConquista(p,c.id))continue;
+    let ok=false;try{ok=c.ok(p)}catch(e){}
+    if(!ok)continue;
+    const id=p+"_"+c.id;C.lista.push({id,quem:p,ach:c.id,quando:Date.now()});
+    try{await S.db.doc("conquistas/"+id).set({quem:p,ach:c.id,quando:Date.now()})}catch(e){}
+  }
+}
+
+/* ---------- comemoração ---------- */
+function vistas(){try{return JSON.parse(localStorage.getItem("euquefiz.conq.vistas")||"null")}catch(e){return null}}
+function salvarVistas(v){try{localStorage.setItem("euquefiz.conq.vistas",JSON.stringify(v))}catch(e){}}
+function comemorar(){
+  if(!S.eu||!C.carregou)return;
+  let v=vistas();const minhas=conquistasDe(S.eu).map(x=>x.ach);
+  if(v===null){salvarVistas(minhas);return}
+  const novas=minhas.filter(a=>!v.includes(a)&&CQ[a]);if(!novas.length)return;
+  if(document.getElementById("modal").children.length){clearTimeout(C.tc);C.tc=setTimeout(comemorar,2500);return}
+  salvarVistas(v.concat(novas));
+  const c=CQ[novas[0]];
+  modal(el("div",{style:"text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center;padding-block:10px"},
+    el("div",{class:"meta",style:"font-weight:800;letter-spacing:.08em;text-transform:uppercase",text:"Conquista desbloqueada"}),
+    el("div",{class:"trofeu"+(c.lenda?" brilho":""),text:c.icone}),c.lenda?el("div",{class:"chip lenda-chip",text:"Conquista lendária"}):null,
+    el("h3",{text:c.nome}),el("p",{class:"note",style:"padding:0",text:c.desc}),
+    el("p",{class:"meta",text:"A família toda vai ver isso no Mural."}),
+    el("div",{class:"actions",style:"justify-content:center"},
+      el("button",{type:"button",class:"btn stamp",style:"flex:none",onclick:()=>{usarTitulo(c.id);fecharModal()}},"Usar como título"),
+      el("button",{type:"button",class:"btn",onclick:fecharModal},"Fechar"))));
+  if(novas.length>1)setTimeout(()=>{const v2=vistas()||[];salvarVistas(v2.filter(a=>!novas.slice(1).includes(a)));},0);
+}
+async function usarTitulo(id){if(!S.eu)return;try{await S.db.doc("titulos/"+S.eu).set({ach:id});toast("Título atualizado",true)}catch(e){erroEscrita(e)}}
+async function tirarTitulo(){if(!S.eu)return;try{await S.db.doc("titulos/"+S.eu).delete();toast("Título removido",true)}catch(e){erroEscrita(e)}}
+function tituloDe(p){const t=C.titulos[p];return t&&CQ[t]&&temConquista(p,t)?CQ[t]:null}
+
+/* ---------- aba Conquistas ---------- */
+function viewConquistas(){
+  const box=el("div");
+  const minhas=S.eu?conquistasDe(S.eu).length:0;
+  box.append(el("h2",null,"Conquistas",el("small",{text:S.eu?"Você: "+minhas+" de "+CONQUISTAS.length:CONQUISTAS.length+" no total"})));
+  const meu=S.eu&&tituloDe(S.eu);
+  box.append(el("p",{class:"note",style:"padding-top:0",text:meu?"Seu título: "+meu.icone+" "+meu.nome+". Toque em outra conquista sua pra trocar.":"Toque numa conquista que você tem pra usar como título. O ícone aparece no seu avatar."}));
+  box.append(el("div",{class:"conq-grid"},CONQUISTAS.map(c=>{
+    const quem=C.lista.filter(x=>x.ach===c.id).sort((a,b)=>a.quando-b.quando);
+    if(!quem.length)return el("div",{class:"conq locked"},el("div",{class:"ci",text:"🔒"}),el("div",{class:"cn",text:"???"}),el("div",{class:"cd",text:"Conquista secreta"}));
+    const minha=S.eu&&quem.some(x=>x.quem===S.eu);const ehTitulo=meu&&meu.id===c.id;
+    const k=el("div",{class:"conq"+(minha?" mine":"")+(ehTitulo?" title":"")},
+      el("div",{class:"ci",text:c.icone}),el("div",{class:"cn",text:c.nome}),el("div",{class:"cd",text:c.desc}),
+      el("div",{class:"cw"},quem.map(x=>el("span",{title:x.quem+" em "+new Date(x.quando).toLocaleDateString("pt-BR")},avatarSimples(x.quem)))),
+      minha?el("button",{type:"button",class:"btn",style:"font-size:.8rem;padding:6px 10px",onclick:()=>ehTitulo?tirarTitulo():usarTitulo(c.id)},ehTitulo?"Tirar título":"Usar como título"):null);
+    return k;
+  })));
+  return box;
+}
+function avatarSimples(nome){return el("span",{class:"av",style:"background:"+(CORES[nome]||"#667")+";width:24px;height:24px;font-size:.75rem"},(nome||"?")[0])}
+
+/* ---------- integrações ---------- */
+const _avatar=avatar;
+avatar=function(nome){const a=_avatar(nome);const t=tituloDe(nome);if(!t)return a;return el("span",{class:"av-wrap",title:t.nome},a,el("span",{class:"av-badge","aria-label":"Título: "+t.nome,text:t.icone}))};
+const _rankList=rankList;
+rankList=function(lista){const r=_rankList(lista);r.querySelectorAll(".rk").forEach((row,i)=>{const n=lista[i]&&lista[i][0];const t=n&&tituloDe(n);if(t){const nm=row.children[2]&&row.children[2].firstChild;if(nm)nm.after(el("div",{class:"meta",style:"font-size:.75rem",text:t.icone+" "+t.nome}))}});return r};
+const _viewMural=viewMural;
+viewMural=function(){
+  const box=el("div");
+  const rec=C.lista.filter(x=>Date.now()-x.quando<14*DAY&&CQ[x.ach]).sort((a,b)=>b.quando-a.quando).slice(0,8);
+  if(rec.length){box.append(el("h2",null,"Conquistas recentes"));
+    box.append(el("div",{class:"list"},rec.map(x=>{const c=CQ[x.ach];return el("div",{class:"card conq-post"},
+      el("div",{class:"row",style:"justify-content:flex-start"},el("div",{class:"ci",style:"font-size:2rem",text:c.icone}),
+        el("div",{style:"min-width:0"},el("div",{class:"tname",text:x.quem+" desbloqueou: "+c.nome}),el("div",{class:"meta",text:c.desc+" · "+quandoTxt(x.quando)}))))})))}
+  box.append(_viewMural());return box;
+};
+const _render=render;
+render=function(){_render();agendarVerificacao();comemorar()};
+
+function bootConquistas(db){
+  if(C.booted)return;C.booted=true;
+  db.collection("conquistas").onSnapshot(s=>{C.lista=s.docs.map(d=>({id:d.id,...d.data()}));if(!s.metadata.fromCache)C.carregou=true;render()},()=>{});
+  db.collection("titulos").onSnapshot(s=>{const t={};s.docs.forEach(d=>t[d.id]=d.data().ach);C.titulos=t;render()},()=>{});
+}
+VIEWS.conquistas=viewConquistas;
+if(S.db)bootConquistas(S.db);
+render();
+</script>
+<script>
+/* ===== Fase 3 Pro Max (Lista de compras) e Fase 4 (Tarefas Lendárias) ===== */
+// Lendárias fixas: para incluir uma nova, copie uma linha e mude o id (sempre começando com "lenda-"), o nome, os pontos e a conquista.
+const LENDARIAS_CODIGO=[
+ {id:"lenda-onete",nome:"Castrar Dona Onete",pts:200,conqNome:"Cutucando onça com vara curta",conqIcone:"🐆"},
+ {id:"lenda-fundos",nome:"Arrumar a bagunça dos fundos",pts:200,conqNome:"Arqueólogo dos Fundos",conqIcone:"🏺"},
+ {id:"lenda-guarda-roupa",nome:"Destralhar o guarda-roupa e doar o que não usa",pts:100,conqNome:"Desapego Supremo",conqIcone:"🧺"},
+ {id:"lenda-geladeira",nome:"Limpar atrás da geladeira e do fogão",pts:75,conqNome:"Encontrou o Jurássico",conqIcone:"🦖"},
+ {id:"lenda-cortinas",nome:"Lavar as cortinas",pts:75,conqNome:"Cortina de Fumaça",conqIcone:"🌫️"},
+ {id:"lenda-gaveta",nome:"Organizar a gaveta da bagunça",pts:50,conqNome:"A Gaveta Proibida",conqIcone:"🗝️"},
+];
+const ICONES_LENDA=["🐉","🦁","🐆","🏺","🗝️","🦖","⚔️","🛡️","👑","💎","🔥","🌋","🧙","🏰","🪓","🌪️"];
+const SECOES_LISTA=[["mercado","Geladeira e mercado"],["limpeza","Limpeza"],["outros","Farmácia e outros"]];
+const SUG_LISTA={mercado:["Leite","Pão","Ovos","Arroz","Feijão","Café","Açúcar","Frutas","Carne","Queijo"],limpeza:["Detergente","Sabão em pó","Amaciante","Papel higiênico","Água sanitária","Esponja","Saco de lixo","Desinfetante"],outros:["Pasta de dente","Sabonete","Shampoo","Remédio","Ração do pet","Pilhas"]};
+const L={feitas:{},sug:[],lista:[],booted:false,limpou:false};
+
+function todasLendas(){const db=S.tarefas.filter(t=>t.lendaria);const ids=new Set(db.map(t=>t.id));return LENDARIAS_CODIGO.filter(t=>!ids.has(t.id)).map(t=>({...t,freq:"unica",cat:"lenda",lendaria:true})).concat(db)}
+function lendaFeita(id){return !!L.feitas[id]}
+
+/* ---------- conquistas lendárias ---------- */
+function sincronizarConqLendas(){for(const t of todasLendas()){if(!CQ[t.id])CQ[t.id]={id:t.id,icone:t.conqIcone||"⚜️",nome:t.conqNome||t.nome,desc:"Lendária: "+t.nome+".",lenda:true}}}
+async function verificarLendas(){
+  if(!S.db||!C.carregou)return;
+  for(const id in L.feitas){const d=L.feitas[id];if(!Array.isArray(d.quem))continue;
+    for(const p of d.quem){if(!PESSOAS.includes(p)||temConquista(p,id))continue;
+      C.lista.push({id:p+"_"+id,quem:p,ach:id,quando:Date.now()});
+      try{await S.db.doc("conquistas/"+p+"_"+id).set({quem:p,ach:id,quando:Date.now()})}catch(e){}}}
+}
+window.aoAnularLenda=async function(f,anulada){
+  const eq=f.equipe&&f.equipe.length?f.equipe:[f.quem];
+  try{
+    if(anulada){await S.db.doc("lendas_feitas/"+f.tarefa).delete();for(const p of eq)await S.db.doc("conquistas/"+p+"_"+f.tarefa).delete().catch(()=>{})}
+    else if(!L.feitas[f.tarefa])await S.db.doc("lendas_feitas/"+f.tarefa).set({quem:eq,quando:f.quando,grupo:f.grupo||f.id});
+  }catch(e){}
+};
+
+/* ---------- Tarefas: seção lendária ---------- */
+const _viewHoje=viewHoje;
+viewHoje=function(){
+  const todas=S.tarefas;let base;
+  S.tarefas=todas.filter(t=>!t.lendaria);try{base=_viewHoje()}finally{S.tarefas=todas}
+  const box=el("div");
+  box.append(base);
+  const lendas=todasLendas();const pend=lendas.filter(t=>!lendaFeita(t.id)).sort((a,b)=>b.pts-a.pts),feitas=lendas.filter(t=>lendaFeita(t.id));
+  const votando=L.sug.filter(x=>x.status==="aberta");
+  const lb=el("div");
+  lb.append(el("h2",{class:"lenda-h"},"Tarefas Lendárias",el("small",{text:"as que ninguém quer fazer"})));
+  lb.append(el("div",{class:"list"},pend.map(cardLenda)));
+  if(votando.length){lb.append(el("h2",null,"Lendárias em votação",el("small",{text:"precisa de todos os "+PESSOAS.length})));lb.append(el("div",{class:"list"},votando.map(cardSugLenda)))}
+  lb.append(el("div",{style:"padding-top:10px"},el("button",{type:"button",class:"btn",style:"width:100%;border-style:solid;padding:12px;border-color:#C9A227",onclick:abrirSugLenda},"+ Sugerir lendária")));
+  if(feitas.length){const d=el("details",null,el("summary",{text:"Lendas concluídas ("+feitas.length+")"}));
+    d.append(el("div",{class:"list done-list"},feitas.map(t=>{const x=L.feitas[t.id];return el("div",{class:"card lenda-feita"},el("div",{style:"font-size:1.6rem",text:t.conqIcone||"⚜️"}),
+      el("div",{style:"flex:1;min-width:0"},el("div",{class:"tname",text:t.nome}),el("div",{class:"meta",text:(x.quem||[]).join(", ")+" · "+quandoTxt(x.quando)})))})));lb.append(d)}
+  box.append(el("details",{class:"lenda-sec"},el("summary",{class:"lenda-h"},"Tarefas Lendárias ("+pend.length+")"),lb));
+  return box;
+};
+function cardLenda(t){
+  return el("div",{class:"card lenda"},
+    el("div",{class:"row"},el("div",{class:"tname",text:t.nome}),el("div",{class:"pts lenda-pts",text:"+"+t.pts})),
+    el("div",{class:"meta"},el("span",{class:"chip lenda-chip",text:"Lendária"}),el("span",{text:"só uma vez · dá pra fazer em grupo · conquista secreta"})),
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn stamp lenda-btn",onclick:()=>fazerLenda(t)},"Eu que fiz")));
+}
+function pickerFoto(id,texto,onFoto){
+  const prev=el("div");
+  const inp=el("input",{id,type:"file",accept:"image/*",onchange:async()=>{const f=inp.files&&inp.files[0];if(!f)return;
+    try{const d=await comprimir(f,900,190000);onFoto(d);prev.replaceChildren(el("img",{class:"preview",src:d,alt:texto}));lbl.firstChild.textContent=texto+" ✓ (trocar)"}catch(e){toast("Não deu pra ler essa foto.",true)}}});
+  const lbl=el("label",{class:"pick",for:id},texto,inp);
+  return el("div",{style:"display:flex;flex-direction:column;gap:6px"},lbl,prev);
+}
+function fazerLenda(t){
+  if(!S.eu){escolherPessoa();return}
+  const equipe=new Set([S.eu]);let antes=null,depois=null;const msg=el("div",{class:"err"});
+  const chips=el("div",{class:"actions"});
+  const desenhar=()=>{chips.replaceChildren(...PESSOAS.map(p=>el("button",{type:"button",class:"btn claim"+(equipe.has(p)?" mine":""),"aria-pressed":equipe.has(p)?"true":"false",onclick:()=>{if(p===S.eu)return;equipe.has(p)?equipe.delete(p):equipe.add(p);desenhar()}},p)));ptsTxt.textContent="Cada um ganha +"+Math.round(t.pts/equipe.size)+" pts ("+t.pts+" divididos por "+equipe.size+")"};
+  const ptsTxt=el("div",{class:"meta",style:"font-weight:800"});
+  const ok=el("button",{type:"button",class:"btn stamp lenda-btn",onclick:async()=>{
+    if(!antes||!depois){msg.textContent="Coloque a foto do antes e a do depois.";return}
+    ok.disabled=true;ok.textContent="Enviando…";
+    const grupo=Date.now().toString(36)+Math.random().toString(36).slice(2,6);const eq=[...equipe];const agora=Date.now();const pts=Math.round(t.pts/eq.length);
+    try{
+      await S.db.doc("fotos/"+grupo).set({img:depois,antes,quando:agora});
+      for(const p of eq)await S.db.doc("feitos/"+grupo+"-"+p).set({tarefa:t.id,nome:t.nome,cat:"lenda",pts,quem:p,quando:agora,contra:{},grupo,foto:grupo,equipe:eq});
+      await S.db.doc("lendas_feitas/"+t.id).set({quem:eq,quando:agora,grupo});
+      fecharModal();toast("LENDÁRIO.");
+    }catch(e){ok.disabled=false;ok.textContent="Eu que fiz";msg.textContent=textoErro(e)}
+  }},"Eu que fiz");
+  modal(el("h3",{class:"lenda-title",text:t.nome}),
+    el("p",{class:"note",style:"padding:0",text:"Quem participou? Os pontos são divididos e todo mundo ganha a conquista lendária."}),chips,ptsTxt,
+    pickerFoto("lenda-antes","Foto do antes",d=>antes=d),pickerFoto("lenda-depois","Foto do depois",d=>depois=d),msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),ok));
+  desenhar();
+}
+function cardSugLenda(x){
+  const v=Object.keys(x.votos||{}).filter(k=>x.votos[k]);const eu=S.eu&&x.votos&&x.votos[S.eu];const minha=x.quem===S.eu;
+  const ac=minha?el("button",{type:"button",class:"btn",onclick:()=>S.db.doc("lendas_sug/"+x.id).update({status:"retirada"}).catch(erroEscrita)},"Retirar sugestão")
+    :el("button",{type:"button",class:"btn claim"+(eu?" mine":""),disabled:!S.eu,onclick:()=>votarLenda(x,!eu)},eu?"Aprovei ✓":"Aprovo");
+  return el("div",{class:"card lenda",style:"border-style:solid"},
+    el("div",{class:"row"},el("div",{class:"tname",text:x.nome}),el("div",{class:"pts lenda-pts",text:"+"+x.pts})),
+    el("div",{class:"meta",text:"Conquista: "+x.conqIcone+" "+x.conqNome+" · sugerida por "+x.quem}),
+    el("div",{class:"meta",text:"Aprovaram ("+v.length+"/"+PESSOAS.length+"): "+v.join(", ")}),el("div",{class:"actions"},ac));
+}
+async function votarLenda(x,ligar){
+  try{await S.db.doc("lendas_sug/"+x.id).update({["votos."+S.eu]:ligar});
+    const n=Object.keys(x.votos||{}).filter(k=>x.votos[k]&&k!==S.eu).length+(ligar?1:0);
+    if(ligar&&n>=PESSOAS.length){
+      try{await S.db.doc("tarefas/lenda-sug-"+x.id).set({nome:x.nome,pts:x.pts,freq:"unica",cat:"lenda",lendaria:true,conqNome:x.conqNome,conqIcone:x.conqIcone})}catch(e){}
+      await S.db.doc("lendas_sug/"+x.id).update({status:"aprovada"});toast("Nova lenda aprovada.",true)}
+  }catch(e){erroEscrita(e)}
+}
+function abrirSugLenda(){
+  if(!S.eu){escolherPessoa();return}
+  const msg=el("div",{class:"err"});let icone=ICONES_LENDA[0];
+  const cs=campoCss();
+  const nome=el("input",{id:"ls-nome",type:"text",maxlength:"60",placeholder:"Ex.: Limpar a caixa d'água",style:cs});
+  const pts=el("select",{id:"ls-pts",style:cs},[50,75,100,125,150].map(n=>el("option",{value:String(n),selected:n===100},n+" pontos")));
+  const cn=el("input",{id:"ls-conq",type:"text",maxlength:"50",placeholder:"Ex.: Mergulhador das Profundezas",style:cs});
+  const ic=el("div",{class:"actions"});const desenhar=()=>ic.replaceChildren(...ICONES_LENDA.map(i=>el("button",{type:"button",class:"btn"+(i===icone?" claim mine":""),style:"font-size:1.2rem;padding:6px 10px","aria-pressed":i===icone?"true":"false",onclick:()=>{icone=i;desenhar()}},i)));desenhar();
+  const ok=el("button",{type:"button",class:"btn stamp lenda-btn",onclick:async()=>{
+    const n=nome.value.trim(),c=cn.value.trim();if(n.length<3||c.length<3){msg.textContent="Preencha a tarefa e o nome da conquista.";return}
+    ok.disabled=true;const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+    try{await S.db.doc("lendas_sug/"+id).set({nome:n,pts:Number(pts.value),conqNome:c,conqIcone:icone,quem:S.eu,quando:Date.now(),votos:{[S.eu]:true},status:"aberta"});fecharModal();toast("Lenda sugerida.",true)}
+    catch(e){ok.disabled=false;msg.textContent=textoErro(e)}
+  }},"Sugerir");
+  modal(el("h3",{class:"lenda-title",text:"Sugerir lendária"}),el("p",{class:"note",style:"padding:0",text:"Só vira lendária se TODOS os "+PESSOAS.length+" aprovarem."}),
+    lab("ls-nome","Tarefa"),nome,lab("ls-pts","Quanto vale"),pts,lab("ls-conq","Nome da conquista"),cn,el("div",{class:"meta",style:"font-weight:700",text:"Ícone"}),ic,msg,
+    el("div",{class:"actions"},el("button",{type:"button",class:"btn",onclick:fecharModal},"Cancelar"),ok));
+  nome.focus();
+}
+
+/* ---------- Conquistas: seção lendária ---------- */
+const _viewConquistas=viewConquistas;
+viewConquistas=function(){
+  const box=el("div");const lendas=todasLendas();
+  const minhas=S.eu?lendas.filter(t=>temConquista(S.eu,t.id)).length:0;
+  box.append(el("h2",{class:"lenda-h"},"Conquistas Lendárias",el("small",{text:S.eu?"Você: "+minhas+" de "+lendas.length:""})));
+  const meu=S.eu&&tituloDe(S.eu);
+  box.append(el("div",{class:"conq-grid"},lendas.map(t=>{
+    const c=CQ[t.id];const quem=C.lista.filter(x=>x.ach===t.id);
+    if(!quem.length)return el("div",{class:"conq locked lenda-locked"},el("div",{class:"ci",text:"🔒"}),el("div",{class:"cn",text:"???"}),el("div",{class:"cd",text:"Conquista lendária secreta"}));
+    const minha=S.eu&&quem.some(x=>x.quem===S.eu);const ehTitulo=meu&&meu.id===t.id;
+    return el("div",{class:"conq lenda-conq"+(ehTitulo?" title":"")},el("div",{class:"ci brilho",text:c.icone}),el("div",{class:"cn",text:c.nome}),el("div",{class:"cd",text:c.desc}),
+      el("div",{class:"cw"},quem.map(x=>avatarSimples(x.quem))),
+      minha?el("button",{type:"button",class:"btn",style:"font-size:.8rem;padding:6px 10px",onclick:()=>ehTitulo?tirarTitulo():usarTitulo(t.id)},ehTitulo?"Tirar título":"Usar como título"):null);
+  })));
+  box.append(_viewConquistas());
+  return box;
+};
+VIEWS.conquistas=viewConquistas;
+const _avatarL=avatar;
+avatar=function(nome){const a=_avatarL(nome);const t=tituloDe(nome);if(t&&t.lenda)a.classList.add("lenda");return a};
+
+/* ---------- Lista de compras ---------- */
+function viewLista(){
+  const box=el("div");const hoje=dayStart(Date.now());
+  box.append(el("h2",null,"O que está faltando?",el("small",{text:"qualquer um adiciona"})));
+  for(const [sec,titulo] of SECOES_LISTA){
+    const itens=L.lista.filter(x=>x.secao===sec);
+    const falta=itens.filter(x=>!x.comprado).sort((a,b)=>a.quando-b.quando),comprados=itens.filter(x=>x.comprado&&x.compradoEm>=hoje);
+    const inp=el("input",{id:"add-"+sec,type:"text",maxlength:"40",placeholder:"Adicionar item…","aria-label":"Adicionar item em "+titulo,style:campoCss(),
+      onkeydown:e=>{if(e.key==="Enter"){e.preventDefault();addItem(sec,inp.value,inp)}}});
+    const nomes=new Set(falta.map(x=>x.nome.toLowerCase()));
+    const sugs=(SUG_LISTA[sec]||[]).filter(n=>!nomes.has(n.toLowerCase())).slice(0,8);
+    box.append(el("div",{class:"card lista-sec"},
+      el("div",{class:"row"},el("div",{class:"tname",text:titulo}),el("span",{class:"chip",text:falta.length+" faltando"})),
+      el("div",{style:"display:flex;gap:8px"},inp,el("button",{type:"button",class:"btn",onclick:()=>addItem(sec,inp.value,inp)},"Adicionar")),
+      falta.length?el("ul",{class:"itens"},falta.map(x=>itemLi(x))):el("p",{class:"note",style:"padding:0",text:"Nada faltando aqui."}),
+      sugs.length?el("div",{class:"sugs"},el("span",{class:"meta",text:"Rápido:"}),sugs.map(n=>el("button",{type:"button",class:"chip-btn",onclick:()=>addItem(sec,n)},"+ "+n))):null,
+      comprados.length?el("ul",{class:"itens feitos"},comprados.map(x=>itemLi(x))):null));
+  }
+  const meusHoje=L.lista.filter(x=>x.comprado&&x.compradoEm>=hoje&&x.compradoPor===S.eu);
+  if(meusHoje.length&&typeof abrirCompra==="function")box.append(el("button",{type:"button",class:"btn stamp",style:"width:100%;margin-top:12px;padding:12px",onclick:()=>{S.tab="contas";render();abrirCompra()}},"Registrar quanto gastei ("+meusHoje.length+(meusHoje.length===1?" item)":" itens)")));
+  return box;
+}
+function itemLi(x){
+  const cb=el("input",{type:"checkbox",id:"it-"+x.id,checked:!!x.comprado,onchange:()=>marcarItem(x,cb.checked)});
+  return el("li",{class:x.comprado?"ok":""},cb,el("label",{for:"it-"+x.id,text:x.nome}),
+    x.comprado?el("span",{class:"meta",text:x.compradoPor||""}):el("span",{class:"meta",text:x.quem||""}),
+    el("button",{type:"button",class:"x","aria-label":"Remover "+x.nome,onclick:()=>S.db.doc("lista/"+x.id).delete().catch(erroEscrita)},"✕"));
+}
+async function addItem(sec,txt,inp){
+  if(!S.eu){escolherPessoa();return}
+  const nome=String(txt||"").trim().slice(0,40);if(!nome)return;
+  if(L.lista.some(x=>!x.comprado&&x.nome.toLowerCase()===nome.toLowerCase())){toast(nome+" já está na lista",true);return}
+  const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  try{await S.db.doc("lista/"+id).set({nome,secao:sec,quem:S.eu,quando:Date.now(),comprado:false});if(inp){inp.value="";inp.focus()}}catch(e){erroEscrita(e)}
+}
+async function marcarItem(x,on){
+  if(!S.eu){escolherPessoa();return}
+  try{await S.db.doc("lista/"+x.id).set({nome:x.nome,secao:x.secao,quem:x.quem,quando:x.quando,comprado:on,...(on?{compradoPor:S.eu,compradoEm:Date.now()}:{})})}catch(e){erroEscrita(e)}
+}
+VIEWS.lista=viewLista;
+
+/* ---------- integração ---------- */
+const _renderL=render;
+render=function(){sincronizarConqLendas();_renderL();verificarLendas()};
+function bootFase4(db){
+  if(L.booted)return;L.booted=true;
+  db.collection("lendas_feitas").onSnapshot(s=>{const m={};s.docs.forEach(d=>m[d.id]=d.data());L.feitas=m;render()},()=>{});
+  db.collection("lendas_sug").where("status","==","aberta").onSnapshot(s=>{L.sug=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{});
+  db.collection("lista").onSnapshot(s=>{L.lista=s.docs.map(d=>({id:d.id,...d.data()}));
+    if(!L.limpou&&!s.metadata.fromCache){L.limpou=true;const lim=dayStart(Date.now())-DAY;L.lista.filter(x=>x.comprado&&x.compradoEm<lim).forEach(x=>db.doc("lista/"+x.id).delete().catch(()=>{}))}
+    if(S.tab==="lista")render()},()=>{});
+}
+if(S.db)bootFase4(S.db);
+render();
+</script>
+<script src="pilula.js"></script><!-- menu em pílula + atalhos + sincronizar (apague esta linha para voltar ao menu antigo) -->
+<script src="lista-inteligente.js"></script>
+<script src="ofertas.js"></script><!-- ofertas dos encartes em Finanças > Mercado (apague esta linha para tirar) -->
+<script src="rotina.js"></script><!-- rotina da casa: missões fixas por dia da semana (apague esta linha para tirar) -->
+</body>
+</html>
