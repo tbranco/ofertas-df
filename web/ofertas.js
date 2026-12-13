@@ -1,5 +1,5 @@
 /* ===== Ofertas dos encartes (Dia a Dia, Ultrabox, Big Box, Tatico) =====
-   Arquivo separado: aparece como um quadro "Ofertas da semana" dentro de Finanças > Mercado.
+   Arquivo separado: aparece como um quadro "Ofertas da semana" na aba Lista, junto da lista de compras.
    Para tirar, apague a linha <script src="ofertas.js"> do fim do index.html.
    Os preços vêm do robô dos encartes (GitHub Action grátis, leitura por OCR), que gera ofertas.json.
    Quando o robô estiver no GitHub, coloque o endereço do arquivo em OFERTAS_URL. */
@@ -84,10 +84,7 @@ function quadro(){
   return box;
 }
 
-// Encaixa o quadro no fim da tela do Mercado, sem mexer no código de lá.
-if(typeof viewMercado==="function"){
-  const original=viewMercado;
-  viewMercado=function(){const b=original.apply(this,arguments);try{b.append(quadro())}catch(e){}return b};
-  if(typeof render==="function")try{render()}catch(e){}
-}
+// O quadro aparece na aba Lista (o lista-inteligente.js chama window.OfertasQuadro).
+window.OfertasQuadro=quadro;
+if(typeof render==="function")try{render()}catch(e){}
 })();
