@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-16T16:50-03:00",
+ "atualizado_em": "2026-12-17T13:22-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
-  "Dia a Dia": "1 página(s), 21 oferta(s)",
+  "Dia a Dia": "1 página(s), 16 oferta(s)",
   "Ultrabox": "40 página(s), 28 oferta(s)",
-  "Big Box": "40 página(s), 41 oferta(s)",
+  "Big Box": "29 página(s), 25 oferta(s)",
   "Tatico": "12 página(s), 102 oferta(s)"
  },
  "ofertas": [
@@ -36,15 +36,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "ABACAXI",
-   "busca": "abacaxi",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Tatico",
    "produto": "ABSORVENTE SYM ULTRA CONFORTO COM ABAS",
    "busca": "absorvente sym ultra conforto com abas",
@@ -52,15 +43,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "ACADA",
-   "busca": "acada",
-   "preco_centavos": 439,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -79,42 +61,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "ALFACE",
-   "busca": "alface",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "ALHO",
-   "busca": "alho",
-   "preco_centavos": 179,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "AMEIXA MNS",
-   "busca": "ameixa mns",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Ancho Maturatta ou Confraria Peça vácuo",
-   "busca": "ancho maturatta ou confraria peca vacuo",
-   "preco_centavos": 698,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-7-scaled.webp"
   },
   {
    "mercado": "Tatico",
@@ -180,15 +126,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "BATATADOCE",
-   "busca": "batatadoce",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Ultrabox",
    "produto": "Bebida Láctea UHT Chocolate",
    "busca": "bebida lactea uht chocolate",
@@ -252,15 +189,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
   },
   {
-   "mercado": "Big Box",
-   "produto": "bsolut Natural litro",
-   "busca": "bsolut natural litro",
-   "preco_centavos": 998,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-13-scaled.webp"
-  },
-  {
    "mercado": "Tatico",
    "produto": "CALA RE",
    "busca": "cala re",
@@ -279,6 +207,15 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
   },
   {
+   "mercado": "Dia a Dia",
+   "produto": "CAPA DE",
+   "busca": "capa de",
+   "preco_centavos": 3699,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
    "mercado": "Tatico",
    "produto": "CARE",
    "busca": "care",
@@ -288,13 +225,13 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
   },
   {
-   "mercado": "Big Box",
-   "produto": "CARE",
-   "busca": "care",
-   "preco_centavos": 28398,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-15-scaled.webp"
+   "mercado": "Dia a Dia",
+   "produto": "CARNE SUÍNA COM TOUCINHO",
+   "busca": "carne suina com toucinho",
+   "preco_centavos": 1099,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -304,15 +241,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE11.png"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "CASTANHA CAJU TORRADA SEM SALEURO COMPANY 100G",
-   "busca": "castanha caju torrada sem saleuro company 100g",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
   },
   {
    "mercado": "Ultrabox",
@@ -414,22 +342,58 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
   },
   {
-   "mercado": "Big Box",
-   "produto": "Costela Suína Tempe: bor Barbecue Perdigão Na Brasa",
-   "busca": "costela suina tempe: bor barbecue perdigao na brasa",
-   "preco_centavos": 998,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-7-scaled.webp"
+   "mercado": "Dia a Dia",
+   "produto": "COSTELA MINGA CONGELADA OUSERRADAKG",
+   "busca": "costela minga congelada ouserradakg",
+   "preco_centavos": 2399,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
-   "mercado": "Big Box",
-   "produto": "Creme de Leite Leve Piracanjuba TP 200g",
-   "busca": "creme de leite leve piracanjuba tp 200g",
-   "preco_centavos": 698,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-9-scaled.webp"
+   "mercado": "Dia a Dia",
+   "produto": "COSTELASUÍNA CONGELADA OU SERRADA",
+   "busca": "costelasuina congelada ou serrada",
+   "preco_centavos": 1699,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "COXÃO DURO BOVINO PEÇA BOI PLENAKG",
+   "busca": "coxao duro bovino peca boi plenakg",
+   "preco_centavos": 4199,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "COXÃO MOLE BOVINO PEÇA BOI PLENAKG",
+   "busca": "coxao mole bovino peca boi plenakg",
+   "preco_centavos": 4499,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "COXINHA DA COPACOL OU SUPER FRANGO",
+   "busca": "coxinha da copacol ou super frango",
+   "preco_centavos": 1069,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "CUPIM BOVINO RESFRIADO",
+   "busca": "cupim bovino resfriado",
+   "preco_centavos": 3499,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -457,15 +421,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "de Salmão Congelado",
-   "busca": "de salmao congelado",
-   "preco_centavos": 998,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-7-scaled.webp"
   },
   {
    "mercado": "Tatico",
@@ -558,15 +513,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
   },
   {
-   "mercado": "Big Box",
-   "produto": "Em es",
-   "busca": "em es",
-   "preco_centavos": 135,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-12-scaled.webp"
-  },
-  {
    "mercado": "Tatico",
    "produto": "Enconho",
    "busca": "enconho",
@@ -583,15 +529,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Energético Monster bores 473ml",
-   "busca": "energetico monster bores 473ml",
-   "preco_centavos": 898,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-13-scaled.webp"
   },
   {
    "mercado": "Tatico",
@@ -628,15 +565,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "EURO COMPANY 200G",
-   "busca": "euro company 200g",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -700,6 +628,24 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "FILÉ DE PEITO DE FRANGO CONGELADO SUPER FRANGO BANDEJA",
+   "busca": "file de peito de frango congelado super frango bandeja",
+   "preco_centavos": 1699,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "FILÉ RIVIERAB00G",
+   "busca": "file rivierab00g",
+   "preco_centavos": 2999,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -882,15 +828,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "LARANJAPERA",
-   "busca": "laranjapera",
-   "preco_centavos": 99,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Big Box",
    "produto": "LAVA",
    "busca": "lava",
@@ -927,22 +864,13 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
   },
   {
-   "mercado": "Big Box",
-   "produto": "Limpador Perfumado UAU de Desconto Fragrâncias",
-   "busca": "limpador perfumado uau de desconto fragrancias",
-   "preco_centavos": 698,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-16-scaled.webp"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Líquido",
-   "busca": "liquido",
-   "preco_centavos": 198,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-15-scaled.webp"
+   "mercado": "Dia a Dia",
+   "produto": "LINGUIÇA DE FRANGO PARA CHURRASCO RESFRIADA SUPER FRANGO 1KG",
+   "busca": "linguica de frango para churrasco resfriada super frango 1kg",
+   "preco_centavos": 1799,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Big Box",
@@ -961,15 +889,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Lombo Suíno Congelado",
-   "busca": "lombo suino congelado",
-   "preco_centavos": 298,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-7-scaled.webp"
   },
   {
    "mercado": "Ultrabox",
@@ -999,15 +918,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "MANGA PALMER",
-   "busca": "manga palmer",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Tatico",
    "produto": "MANTEIGA PIRACANJUBA COM SAL",
    "busca": "manteiga piracanjuba com sal",
@@ -1035,24 +945,6 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "MELANCIA INTEIRA",
-   "busca": "melancia inteira",
-   "preco_centavos": 99,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "MELÃO AMARELO INTEIRO",
-   "busca": "melao amarelo inteiro",
-   "preco_centavos": 439,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Tatico",
    "produto": "MENOS",
    "busca": "menos",
@@ -1069,15 +961,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "MILHO VERDE CENTRAL DO MILHO OU RIQUEZAS DAROÇA BANDEJAS UNIDADES",
-   "busca": "milho verde central do milho ou riquezas daroca bandejas unidades",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -1107,13 +990,13 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-1.webp"
   },
   {
-   "mercado": "Big Box",
-   "produto": "Mix de Amendoim roCompany 200g",
-   "busca": "mix de amendoim rocompany 200g",
-   "preco_centavos": 1498,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-13-scaled.webp"
+   "mercado": "Dia a Dia",
+   "produto": "MOELA CONGELADA SUPER FRANGO",
+   "busca": "moela congelada super frango",
+   "preco_centavos": 899,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Ultrabox",
@@ -1170,24 +1053,6 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "NECTARINA",
-   "busca": "nectarina",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Nestlé Tradicional",
-   "busca": "nestle tradicional",
-   "preco_centavos": 1598,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-14-scaled.webp"
-  },
-  {
    "mercado": "Ultrabox",
    "produto": "ns inho Chileno De Los Andes Mitro",
    "busca": "ns inho chileno de los andes mitro",
@@ -1204,6 +1069,15 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-aguas-claras-1106-2026-12-16-pagina-1-scaled.webp"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "OFERTAS",
+   "busca": "ofertas",
+   "preco_centavos": 789,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Tatico",
@@ -1249,24 +1123,6 @@
    "publicado": "2026-12-13",
    "campanha": null,
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-ofertas-segunda-e-terca-2026-12-11-pagina-2.webp"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "OVOS BRANCOS BANDEJA COM UNIDADES MANTIQUEIRA OU EMAPE",
-   "busca": "ovos brancos bandeja com unidades mantiqueira ou emape",
-   "preco_centavos": 1589,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "PACOTE",
-   "busca": "pacote",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
   },
   {
    "mercado": "Big Box",
@@ -1332,6 +1188,15 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-1.webp"
   },
   {
+   "mercado": "Dia a Dia",
+   "produto": "PEITO DE FRANGO CONGELADO QUALITTI, SUPER FRANGO FRANCAPKG",
+   "busca": "peito de frango congelado qualitti, super frango francapkg",
+   "preco_centavos": 1099,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
    "mercado": "Ultrabox",
    "produto": "Perdigão pedaço",
    "busca": "perdigao pedaco",
@@ -1339,24 +1204,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-rede-1104-2026-12-16-pagina-2-scaled.webp"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "PÊssEGO",
-   "busca": "pessego",
-   "preco_centavos": 799,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Pessego em Copa de 485g",
-   "busca": "pessego em copa de 485g",
-   "preco_centavos": 4198,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-9-scaled.webp"
   },
   {
    "mercado": "Ultrabox",
@@ -1368,15 +1215,6 @@
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-aguas-claras-1106-2026-12-16-pagina-1-scaled.webp"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "PIMENTA CHEIRO",
-   "busca": "pimenta cheiro",
-   "preco_centavos": 249,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Tatico",
    "produto": "PLÁSTICOS SORTIDOS",
    "busca": "plasticos sortidos",
@@ -1384,6 +1222,15 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "POSTA DE PIRAMUTABA CONGELADAKG",
+   "busca": "posta de piramutaba congeladakg",
+   "preco_centavos": 1899,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
   },
   {
    "mercado": "Big Box",
@@ -1566,6 +1413,15 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
   },
   {
+   "mercado": "Dia a Dia",
+   "produto": "SOBRECOXA CONGELADA SUPER FRANGO BANDEJA",
+   "busca": "sobrecoxa congelada super frango bandeja",
+   "preco_centavos": 1199,
+   "publicado": "2026-12-16",
+   "campanha": "Quinta da Proteína - 17/12 - DF",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5391-cluster-132-pagina-1.jpeg"
+  },
+  {
    "mercado": "Big Box",
    "produto": "Suína Coca-Cola",
    "busca": "suina coca-cola",
@@ -1582,24 +1438,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "TÂMARASUED BANDEJA 200G",
-   "busca": "tamarasued bandeja 200g",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "te Concentr; Fragrâncias litro",
-   "busca": "te concentr; fragrancias litro",
-   "preco_centavos": 2198,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-16-scaled.webp"
   },
   {
    "mercado": "Tatico",
@@ -1638,24 +1476,6 @@
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-goias-1105-2026-12-16-pagina-2-scaled.webp"
   },
   {
-   "mercado": "Dia a Dia",
-   "produto": "VAGEM BRANCADIA ADIABANDEJA250G",
-   "busca": "vagem brancadia adiabandeja250g",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
-   "mercado": "Dia a Dia",
-   "produto": "VÁLIDAS NO DIA",
-   "busca": "validas no dia",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
-   "campanha": "Dia de Feira - 16/12 - TODAS AS LOJAS",
-   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5386-cluster-216-pagina-1-1.jpeg"
-  },
-  {
    "mercado": "Tatico",
    "produto": "VASSOURA PLUMA MILEVA COM CABO",
    "busca": "vassoura pluma mileva com cabo",
@@ -1663,15 +1483,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Verdes Casademãe Com Caroço ou Sachet 100g",
-   "busca": "verdes casademae com caroco ou sachet 100g",
-   "preco_centavos": 498,
-   "publicado": "2026-12-08",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-08-pagina-8-scaled.webp"
   },
   {
    "mercado": "Big Box",
