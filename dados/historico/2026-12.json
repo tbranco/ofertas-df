@@ -5888,5 +5888,25 @@
   "campanha": null,
   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-vinhos-1110-2026-12-18-pagina-1-scaled.webp",
   "visto_em": "2026-12-18"
+ },
+ {
+  "mercado": "Dia a Dia",
+  "produto": "ABÓBORAITÁLIA",
+  "busca": "aboboraitalia",
+  "preco_centavos": 199,
+  "publicado": "2026-12-18",
+  "campanha": "FLV Final de Semana - 19 a 31/12 - TDS AS LOJAS",
+  "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/POST-Ofertas-Verdes-3_Easy-Resize.com_.jpg",
+  "visto_em": "2026-12-19"
+ },
+ {
+  "mercado": "Dia a Dia",
+  "produto": "ALHO",
+  "busca": "alho",
+  "preco_centavos": 1790,
+  "publicado": "2026-12-18",
+  "campanha": "FLV Final de Semana - 19 a 31/12 - TDS AS LOJAS",
+  "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/POST-Ofertas-Verdes-1_Easy-Resize.com_.jpg",
+  "visto_em": "2026-12-19"
  }
 ]

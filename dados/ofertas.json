@@ -1,8 +1,8 @@
 {
- "atualizado_em": "2026-12-18T13:10-03:00",
+ "atualizado_em": "2026-12-19T12:25-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
-  "Dia a Dia": "19 página(s), 120 oferta(s)",
+  "Dia a Dia": "30 página(s), 122 oferta(s)",
   "Ultrabox": "40 página(s), 27 oferta(s)",
   "Big Box": "32 página(s), 28 oferta(s)",
   "Tatico": "12 página(s), 102 oferta(s)"
@@ -45,6 +45,15 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
   },
   {
+   "mercado": "Dia a Dia",
+   "produto": "ABÓBORAITÁLIA",
+   "busca": "aboboraitalia",
+   "preco_centavos": 199,
+   "publicado": "2026-12-18",
+   "campanha": "FLV Final de Semana - 19 a 31/12 - TDS AS LOJAS",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/POST-Ofertas-Verdes-3_Easy-Resize.com_.jpg"
+  },
+  {
    "mercado": "Tatico",
    "produto": "ABSORVENTE SYM ULTRA CONFORTO COM ABAS",
    "busca": "absorvente sym ultra conforto com abas",
@@ -79,6 +88,15 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
+  },
+  {
+   "mercado": "Dia a Dia",
+   "produto": "ALHO",
+   "busca": "alho",
+   "preco_centavos": 1790,
+   "publicado": "2026-12-18",
+   "campanha": "FLV Final de Semana - 19 a 31/12 - TDS AS LOJAS",
+   "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/POST-Ofertas-Verdes-1_Easy-Resize.com_.jpg"
   },
   {
    "mercado": "Dia a Dia",
