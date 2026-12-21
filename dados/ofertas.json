@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-20T12:36-03:00",
+ "atualizado_em": "2026-12-21T16:44-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
-  "Dia a Dia": "30 página(s), 122 oferta(s)",
-  "Ultrabox": "40 página(s), 27 oferta(s)",
+  "Dia a Dia": "28 página(s), 122 oferta(s)",
+  "Ultrabox": "39 página(s), 27 oferta(s)",
   "Big Box": "32 página(s), 28 oferta(s)",
-  "Tatico": "12 página(s), 102 oferta(s)"
+  "Tatico": "11 página(s), 103 oferta(s)"
  },
  "ofertas": [
   {
@@ -27,24 +27,6 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-1.webp"
   },
   {
-   "mercado": "Tatico",
-   "produto": "[RSA",
-   "busca": "[rsa",
-   "preco_centavos": 299,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE11.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "ABACA NUTRITIVO",
-   "busca": "abaca nutritivo",
-   "preco_centavos": 1699,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
-  },
-  {
    "mercado": "Dia a Dia",
    "produto": "ABÓBORAITÁLIA",
    "busca": "aboboraitalia",
@@ -55,12 +37,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "ABSORVENTE SYM ULTRA CONFORTO COM ABAS",
-   "busca": "absorvente sym ultra conforto com abas",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-15",
+   "produto": "ACETONA MUSA",
+   "busca": "acetona musa",
+   "preco_centavos": 699,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -72,15 +54,6 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/Post_Fim-de-Semana_DF-E-GOIAS-2_Easy-Resize.com_.jpg"
   },
   {
-   "mercado": "Tatico",
-   "produto": "AÇÚCA ORGAN, ORGÂNICO",
-   "busca": "acuca organ, organico",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
-  },
-  {
    "mercado": "Big Box",
    "produto": "Água de Coco TP litro",
    "busca": "agua de coco tp litro",
@@ -90,6 +63,15 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
   },
   {
+   "mercado": "Tatico",
+   "produto": "ÁGUA SANITÁRIA YPÊ-1L",
+   "busca": "agua sanitaria ype-1l",
+   "preco_centavos": 399,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "ALHO",
    "busca": "alho",
@@ -97,6 +79,15 @@
    "publicado": "2026-12-18",
    "campanha": "FLV Final de Semana - 19 a 31/12 - TDS AS LOJAS",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/POST-Ofertas-Verdes-1_Easy-Resize.com_.jpg"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "ALVEJANTE LIQUIDO",
+   "busca": "alvejante liquido",
+   "preco_centavos": 499,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -127,30 +118,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "APARELHO",
-   "busca": "aparelho",
-   "preco_centavos": 449,
-   "publicado": "2026-12-15",
+   "produto": "ARROZ BRILHANTE",
+   "busca": "arroz brilhante",
+   "preco_centavos": 2199,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "APARELHO DE BARBEAR",
-   "busca": "aparelho de barbear",
-   "preco_centavos": 449,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "as Ade",
-   "busca": "as ade",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -172,39 +145,30 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "AU ce CR",
-   "busca": "au ce cr",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "produto": "AZEITE DE OLIVA GALLO",
+   "busca": "azeite de oliva gallo",
+   "preco_centavos": 2399,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "Aurora PREMIUM",
-   "busca": "aurora premium",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "produto": "baby",
+   "busca": "baby",
+   "preco_centavos": 1899,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Tatico",
    "produto": "básica",
    "busca": "basica",
    "preco_centavos": 3999,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "BÁSICA",
-   "busca": "basica",
-   "preco_centavos": 4499,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -214,6 +178,15 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-5.jpeg"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "Batavo",
+   "busca": "batavo",
+   "preco_centavos": 279,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Ultrabox",
@@ -243,6 +216,15 @@
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-aguas-claras-1106-2026-12-16-pagina-2-scaled.webp"
   },
   {
+   "mercado": "Tatico",
+   "produto": "BISCOITO BELMA MAISENA",
+   "busca": "biscoito belma maisena",
+   "preco_centavos": 399,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "BISCOITO CHOCO BISCUIT BAUDUCCO SABORES 80G",
    "busca": "biscoito choco biscuit bauducco sabores 80g",
@@ -253,12 +235,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "BISCOITO PORTO ALEGRE CHAMPAGNE",
-   "busca": "biscoito porto alegre champagne",
+   "produto": "BISCOITO CLUB SOCIAL",
+   "busca": "biscoito club social",
    "preco_centavos": 549,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -315,15 +297,6 @@
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-goias-1105-2026-12-16-pagina-1-scaled.webp"
   },
   {
-   "mercado": "Tatico",
-   "produto": "Branco",
-   "busca": "branco",
-   "preco_centavos": 2099,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
-  },
-  {
    "mercado": "Dia a Dia",
    "produto": "BRASILEIRO MONTE 750ML",
    "busca": "brasileiro monte 750ml",
@@ -331,24 +304,6 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-13.jpeg"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "CALA RE",
-   "busca": "cala re",
-   "preco_centavos": 899,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "CALDO KNORR",
-   "busca": "caldo knorr",
-   "preco_centavos": 199,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -370,21 +325,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "CARE",
-   "busca": "care",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-15",
+   "produto": "CASA MÁSCARi",
+   "busca": "casa mascari",
+   "preco_centavos": 2599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "CASAFLOR",
-   "busca": "casaflor",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE11.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -412,6 +358,15 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-5.jpeg"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "CEREAL SUCRILHOS KELLOGG'S",
+   "busca": "cereal sucrilhos kellogg's",
+   "preco_centavos": 749,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
   },
   {
    "mercado": "Ultrabox",
@@ -463,9 +418,9 @@
    "produto": "CESTA BÁSICA",
    "busca": "cesta basica",
    "preco_centavos": 4999,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -505,12 +460,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "CHOCOLATE ARCOR",
-   "busca": "chocolate arcor",
+   "produto": "CHOCOLATE EM BARRA NEUGEBAUER",
+   "busca": "chocolate em barra neugebauer",
    "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -523,12 +478,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "COALHADA CANTO DE MINAS INTEGRAL 900G",
-   "busca": "coalhada canto de minas integral 900g",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-15",
+   "produto": "COALHADA NATUR:",
+   "busca": "coalhada natur:",
+   "preco_centavos": 249,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Ultrabox",
@@ -541,48 +496,57 @@
   },
   {
    "mercado": "Tatico",
+   "produto": "COLHE E)",
+   "busca": "colhe e)",
+   "preco_centavos": 1099,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "COLORAÇÃO CREME MAXTON",
+   "busca": "coloracao creme maxton",
+   "preco_centavos": 1199,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
+  },
+  {
+   "mercado": "Tatico",
    "produto": "Com com",
    "busca": "com com",
-   "preco_centavos": 1199,
-   "publicado": "2026-12-15",
+   "preco_centavos": 1099,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
    "produto": "CONDICIONADOR DOVE",
    "busca": "condicionador dove",
    "preco_centavos": 2699,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Tatico",
    "produto": "CONDICIONADOR PANTENE",
    "busca": "condicionador pantene",
    "preco_centavos": 1599,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "CONDICIONADOR SEDA",
-   "busca": "condicionador seda",
-   "preco_centavos": 1599,
-   "publicado": "2026-12-15",
+   "produto": "CONSERVAS",
+   "busca": "conservas",
+   "preco_centavos": 1259,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "CONGELADOS DE",
-   "busca": "congelados de",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -612,6 +576,15 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-10.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "COXINHA DA ASA LEVO",
+   "busca": "coxinha da asa levo",
+   "preco_centavos": 999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "CREME DE",
    "busca": "creme de",
@@ -631,12 +604,39 @@
   },
   {
    "mercado": "Tatico",
+   "produto": "cremosa",
+   "busca": "cremosa",
+   "preco_centavos": 699,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
+  },
+  {
+   "mercado": "Tatico",
    "produto": "DaBe",
    "busca": "dabe",
    "preco_centavos": 1099,
-   "publicado": "2026-12-16",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "DaBele",
+   "busca": "dabele",
+   "preco_centavos": 2999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "DADEIRA",
+   "busca": "dadeira",
+   "preco_centavos": 999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Ultrabox",
@@ -649,48 +649,30 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "DE DESCO",
-   "busca": "de desco",
-   "preco_centavos": 799,
-   "publicado": "2026-12-15",
+   "produto": "DENTALCLEAN SEM ALCOOL",
+   "busca": "dentalclean sem alcool",
+   "preco_centavos": 1599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "DE seu",
-   "busca": "de seu",
-   "preco_centavos": 2999,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "DESINFETANTE POLITRIZ",
-   "busca": "desinfetante politriz",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Tatico",
    "produto": "DESODORANTE AEROSSOL BOZZANO 150ML",
    "busca": "desodorante aerossol bozzano 150ml",
    "preco_centavos": 799,
-   "publicado": "2026-12-16",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "DESODORANTE AEROSSOL OLD SPICE 200ML",
-   "busca": "desodorante aerossol old spice 200ml",
-   "preco_centavos": 1799,
-   "publicado": "2026-12-16",
+   "produto": "DESODORANTE AEROSSOL MONANGE",
+   "busca": "desodorante aerossol monange",
+   "preco_centavos": 899,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -703,12 +685,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "DESODORANTE AEROSSOL TABU 150ML",
-   "busca": "desodorante aerossol tabu 150ml",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "produto": "DESODORANTE CREME BANHO BANHO",
+   "busca": "desodorante creme banho banho",
+   "preco_centavos": 1099,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -748,39 +730,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Dove",
-   "busca": "dove",
-   "preco_centavos": 549,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "Dove original",
-   "busca": "dove original",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "DWHITE",
-   "busca": "dwhite",
+   "produto": "Dura",
+   "busca": "dura",
    "preco_centavos": 899,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "eioo",
-   "busca": "eioo",
-   "preco_centavos": 2999,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -793,12 +748,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Enconho",
-   "busca": "enconho",
+   "produto": "Enconhe",
+   "busca": "enconhe",
    "preco_centavos": 399,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
   },
   {
    "mercado": "Big Box",
@@ -811,39 +766,39 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "ENXAGUANTE BUCAL CLOSE UP",
-   "busca": "enxaguante bucal close up",
-   "preco_centavos": 1349,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "ERVILHA FUGINI",
-   "busca": "ervilha fugini",
+   "produto": "ERVILHA FUGINI 170G",
+   "busca": "ervilha fugini 170g",
    "preco_centavos": 299,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "ESCOVA DENTAL MEDIA",
-   "busca": "escova dental media",
-   "preco_centavos": 499,
-   "publicado": "2026-12-15",
+   "produto": "ESCOVA DE MÃO MILEVA PLÁSTICA",
+   "busca": "escova de mao mileva plastica",
+   "preco_centavos": 299,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "ESMALTE COLORAMA",
-   "busca": "esmalte colorama",
+   "produto": "ESCOVA SANITÁRIA PLUS SANILEVE COM POTE",
+   "busca": "escova sanitaria plus sanileve com pote",
+   "preco_centavos": 799,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "ESMALTE CREMOSO COLORAMA",
+   "busca": "esmalte cremoso colorama",
    "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -874,21 +829,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "FARELO",
-   "busca": "farelo",
-   "preco_centavos": 1179,
-   "publicado": "2026-12-15",
+   "produto": "EXTRATO DE TOMATE ELEFANTE 300G",
+   "busca": "extrato de tomate elefante 300g",
+   "preco_centavos": 549,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "FARINHA DE TRIGO EMEGE ESPECIAL 1KG",
-   "busca": "farinha de trigo emege especial 1kg",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Big Box",
@@ -913,9 +859,9 @@
    "produto": "FEIJÃO VERMELHO DA",
    "busca": "feijao vermelho da",
    "preco_centavos": 699,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -946,12 +892,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "FILÉ DE COXA SOBRECOXA SUPER FRANGO",
-   "busca": "file de coxa sobrecoxa super frango",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-15",
+   "produto": "FIXAÇÃO ALTA FIXAÇÃO",
+   "busca": "fixacao alta fixacao",
+   "preco_centavos": 1499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -964,21 +910,30 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "flor",
-   "busca": "flor",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-15",
+   "produto": "FRALDA CREMER JUMBO SHORTINHO UND",
+   "busca": "fralda cremer jumbo shortinho und",
+   "preco_centavos": 2599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "FRALDA PAMPERS PANTS AJUSTE TOTAL",
-   "busca": "fralda pampers pants ajuste total",
-   "preco_centavos": 3999,
-   "publicado": "2026-12-15",
+   "produto": "FRALDA DESCARTÁVEL CREMER MAGIC CARE",
+   "busca": "fralda descartavel cremer magic care",
+   "preco_centavos": 4499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "FRANGO DESFIADO",
+   "busca": "frango desfiado",
+   "preco_centavos": 1299,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -990,6 +945,24 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-16.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "GELATI",
+   "busca": "gelati",
+   "preco_centavos": 1599,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "GELATINA EM AMIGO VIRTUDE",
+   "busca": "gelatina em amigo virtude",
+   "preco_centavos": 119,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "GINTANQUERAY GARRAFA 750ML",
    "busca": "gintanqueray garrafa 750ml",
@@ -997,15 +970,6 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-11.jpeg"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "GLOSS MAIS",
-   "busca": "gloss mais",
-   "preco_centavos": 2599,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
   },
   {
    "mercado": "Ultrabox",
@@ -1045,57 +1009,48 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Herbissim",
-   "busca": "herbissim",
-   "preco_centavos": 499,
-   "publicado": "2026-12-15",
+   "produto": "GUARDANAPO ELITE",
+   "busca": "guardanapo elite",
+   "preco_centavos": 399,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "Herbissimo",
-   "busca": "herbissimo",
-   "preco_centavos": 599,
-   "publicado": "2026-12-16",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "HIDRATANTE CORPORAL BANHO 400ML",
-   "busca": "hidratante corporal banho 400ml",
+   "produto": "HIDRATANTE CORPORAL FLOR DE YPE",
+   "busca": "hidratante corporal flor de ype",
    "preco_centavos": 1299,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "HIDRATANTE CORPORAL MONANGE 400ML",
-   "busca": "hidratante corporal monange 400ml",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
+   "produto": "ILE DE BOUA",
+   "busca": "ile de boua",
+   "preco_centavos": 899,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "HIDRATANTE CORPORAL PAIXÃO 400ML",
-   "busca": "hidratante corporal paixao 400ml",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
+   "produto": "Imperador PALMITO",
+   "busca": "imperador palmito",
+   "preco_centavos": 1999,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "HIGIÊNICO NEVE SUPREME ROLOS",
-   "busca": "higienico neve supreme rolos",
-   "preco_centavos": 3699,
-   "publicado": "2026-12-15",
+   "produto": "INTEGRAL",
+   "busca": "integral",
+   "preco_centavos": 249,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Ultrabox",
@@ -1105,15 +1060,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-goias-1105-2026-12-16-pagina-2-scaled.webp"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "IOGURTE CHAMBINHO MORANGO",
-   "busca": "iogurte chambinho morango",
-   "preco_centavos": 679,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1170,6 +1116,15 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-9.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "IOGURTE NESTLE NINHO",
+   "busca": "iogurte nestle ninho",
+   "preco_centavos": 599,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "IOGURTE POLPA MORANGO NESTLE CHAMBINHO 510G",
    "busca": "iogurte polpa morango nestle chambinho 510g",
@@ -1215,6 +1170,15 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-9.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "Jasmir; CHIA Grãos CHIA",
+   "busca": "jasmir; chia graos chia",
+   "preco_centavos": 1649,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
+  },
+  {
    "mercado": "Big Box",
    "produto": "Johnnie Walker Red Label",
    "busca": "johnnie walker red label",
@@ -1222,24 +1186,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-1.webp"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "juju",
-   "busca": "juju",
-   "preco_centavos": 1599,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "KETCHUP",
-   "busca": "ketchup",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1252,21 +1198,30 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "KIT SHAMPOO CONDICIONADOR NOVEX 300ML",
-   "busca": "kit shampoo condicionador novex 300ml",
-   "preco_centavos": 1599,
-   "publicado": "2026-12-15",
+   "produto": "Kids",
+   "busca": "kids",
+   "preco_centavos": 499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "LÁCTEA CAROLINA",
-   "busca": "lactea carolina",
-   "preco_centavos": 899,
-   "publicado": "2026-12-15",
+   "produto": "KIT DABELLE SHAMPOO 100ML ÓLEO 190ML",
+   "busca": "kit dabelle shampoo 100ml oleo 190ml",
+   "preco_centavos": 1499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "KIT FAMÍLIA DENTALCLEAN",
+   "busca": "kit familia dentalclean",
+   "preco_centavos": 1599,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1314,15 +1269,6 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
   },
   {
-   "mercado": "Tatico",
-   "produto": "LAVA-ROUPAS EM MINUANO",
-   "busca": "lava-roupas em minuano",
-   "preco_centavos": 1999,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
    "mercado": "Dia a Dia",
    "produto": "LENTILHA",
    "busca": "lentilha",
@@ -1333,21 +1279,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Leve MAIS por",
-   "busca": "leve mais por",
-   "preco_centavos": 4599,
-   "publicado": "2026-12-15",
+   "produto": "LEVE",
+   "busca": "leve",
+   "preco_centavos": 699,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "LEVEMAS",
-   "busca": "levemas",
-   "preco_centavos": 2899,
-   "publicado": "2026-12-16",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1368,6 +1305,24 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-6.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "LIMPADOR CREMOSO CIF 450ML",
+   "busca": "limpador cremoso cif 450ml",
+   "preco_centavos": 1399,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "LIMPADOR PERFUMADO UAU 1,8L",
+   "busca": "limpador perfumado uau 1,8l",
+   "preco_centavos": 1099,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "LINGUIÇA FININHA MISTA DEFUMADA SEARA215G",
    "busca": "linguica fininha mista defumada seara215g",
@@ -1375,6 +1330,15 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-10.jpeg"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "LINGUIÇA MISTA FINA DEFUMADA BOUA",
+   "busca": "linguica mista fina defumada boua",
+   "preco_centavos": 579,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1386,6 +1350,15 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-10.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "LÍQUIDO",
+   "busca": "liquido",
+   "preco_centavos": 1299,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
    "mercado": "Big Box",
    "produto": "Loção Deo Banho Banho Bisnaga",
    "busca": "locao deo banho banho bisnaga",
@@ -1393,15 +1366,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "LOÇÃO HIDRATANTE HIDRAMAIS",
-   "busca": "locao hidratante hidramais",
-   "preco_centavos": 1199,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
   },
   {
    "mercado": "Ultrabox",
@@ -1432,21 +1396,21 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "MAIZENA",
-   "busca": "maizena",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
+   "produto": "Manteiga",
+   "busca": "manteiga",
+   "preco_centavos": 1899,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "MANTEIGA PIRACANJUBA COM SAL",
-   "busca": "manteiga piracanjuba com sal",
+   "produto": "mão;",
+   "busca": "mao;",
    "preco_centavos": 1999,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Big Box",
@@ -1456,6 +1420,15 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "MASSA DE TAPIOCA SUPERTAP",
+   "busca": "massa de tapioca supertap",
+   "preco_centavos": 299,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
   },
   {
    "mercado": "Big Box",
@@ -1470,37 +1443,19 @@
    "mercado": "Tatico",
    "produto": "MENOS",
    "busca": "menos",
-   "preco_centavos": 899,
-   "publicado": "2026-12-15",
+   "preco_centavos": 4599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "MIDRAMAIS",
-   "busca": "midramais",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-15",
+   "produto": "MINT LISTERINE COOL MINT",
+   "busca": "mint listerine cool mint",
+   "preco_centavos": 1599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "MILHO VERDE FUGINI",
-   "busca": "milho verde fugini",
-   "preco_centavos": 259,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "MISTURA PARA BOLO SANDELLA",
-   "busca": "mistura para bolo sandella",
-   "preco_centavos": 379,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Big Box",
@@ -1531,21 +1486,21 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "MORTADELA PEPERI TUBULAR",
-   "busca": "mortadela peperi tubular",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "produto": "MORTA",
+   "busca": "morta",
+   "preco_centavos": 499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "MPRÉ",
-   "busca": "mpre",
-   "preco_centavos": 1499,
-   "publicado": "2026-12-15",
+   "produto": "MORTADELA PEPERI TUBULAR",
+   "busca": "mortadela peperi tubular",
+   "preco_centavos": 599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE8.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1558,12 +1513,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Mussi",
-   "busca": "mussi",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
+   "produto": "Mus:",
+   "busca": "mus:",
+   "preco_centavos": 599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE5.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1573,24 +1528,6 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-9.jpeg"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "Naturega ENVOLVE",
-   "busca": "naturega envolve",
-   "preco_centavos": 149,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "NAZZOTY",
-   "busca": "nazzoty",
-   "preco_centavos": 399,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1609,6 +1546,15 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-5.jpeg"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "Novo",
+   "busca": "novo",
+   "preco_centavos": 149,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
   },
   {
    "mercado": "Ultrabox",
@@ -1630,21 +1576,39 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "OLEO COMPOSTO MARIA TRADICIONAL",
-   "busca": "oleo composto maria tradicional",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-15",
+   "produto": "ODORIZADOR DE AMBIENTE GLADE",
+   "busca": "odorizador de ambiente glade",
+   "preco_centavos": 899,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "óleo de",
-   "busca": "oleo de",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
+   "produto": "OLEO COMPOSTO DE",
+   "busca": "oleo composto de",
+   "preco_centavos": 1699,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "óliva AMEIXA SECA",
+   "busca": "oliva ameixa seca",
+   "preco_centavos": 1299,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "OLIVA AZEITE DE OLIVA GALLO EXTRAVIRGEM",
+   "busca": "oliva azeite de oliva gallo extravirgem",
+   "preco_centavos": 1599,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1657,21 +1621,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Oral-B;",
-   "busca": "oral-b;",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
+   "produto": "PA DE LIXO MILEVA DE MÃO COM PEGADA",
+   "busca": "pa de lixo mileva de mao com pegada",
+   "preco_centavos": 449,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "ORGÂNICO",
-   "busca": "organico",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1701,6 +1656,24 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-9.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "PANO DE PRATO ENCOPA COM BAINHA",
+   "busca": "pano de prato encopa com bainha",
+   "preco_centavos": 599,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "PANTENE",
+   "busca": "pantene",
+   "preco_centavos": 1599,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
    "mercado": "Big Box",
    "produto": "Pão de Alho Seara",
    "busca": "pao de alho seara",
@@ -1708,15 +1681,6 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "PAO DE ALHO ZINHO BAGUETE SABORES",
-   "busca": "pao de alho zinho baguete sabores",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1737,6 +1701,15 @@
    "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-aguas-claras-1106-2026-12-16-pagina-2-scaled.webp"
   },
   {
+   "mercado": "Tatico",
+   "produto": "PAPEL HIGIÊNICO DUETTO COM",
+   "busca": "papel higienico duetto com",
+   "preco_centavos": 2999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "PAPEL HIGIÊNICO FOLHA DUPLA NEVE TOQUE DE SEDA 30M LEVE",
    "busca": "papel higienico folha dupla neve toque de seda 30m leve",
@@ -1744,6 +1717,15 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-14.jpeg"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "PAPEL-TOALHA SOCIAL CLEAN",
+   "busca": "papel-toalha social clean",
+   "preco_centavos": 399,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1800,6 +1782,15 @@
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-1.webp"
   },
   {
+   "mercado": "Tatico",
+   "produto": "PERDIGÃO",
+   "busca": "perdigao",
+   "preco_centavos": 799,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
+  },
+  {
    "mercado": "Ultrabox",
    "produto": "Perdigão pedaço",
    "busca": "perdigao pedaco",
@@ -1845,15 +1836,6 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-10.jpeg"
   },
   {
-   "mercado": "Tatico",
-   "produto": "PLÁSTICOS SORTIDOS",
-   "busca": "plasticos sortidos",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
-  },
-  {
    "mercado": "Dia a Dia",
    "produto": "PÓ DIAADIA 4KG",
    "busca": "po diaadia 4kg",
@@ -1890,6 +1872,15 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-9.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "PÓ LUAL GELEIA QUEENSBERRY. CLÁSSICA",
+   "busca": "po lual geleia queensberry. classica",
+   "preco_centavos": 1899,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "PÓ TRADICIONAL NESCAU 350G",
    "busca": "po tradicional nescau 350g",
@@ -1908,6 +1899,42 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-4.jpeg"
   },
   {
+   "mercado": "Tatico",
+   "produto": "POTES PLÁSTICOS SANREMO",
+   "busca": "potes plasticos sanremo",
+   "preco_centavos": 999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "POTES SANREMO",
+   "busca": "potes sanremo",
+   "preco_centavos": 999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "PowerFr",
+   "busca": "powerfr",
+   "preco_centavos": 349,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "Presunto",
+   "busca": "presunto",
+   "preco_centavos": 799,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
+  },
+  {
    "mercado": "Big Box",
    "produto": "Presunto",
    "busca": "presunto",
@@ -1918,12 +1945,21 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "PRÓ INSE",
-   "busca": "pro inse",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-15",
+   "produto": "PRÓ PR INSE INSE",
+   "busca": "pro pr inse inse",
+   "preco_centavos": 1499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE11.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "PROTECT Com",
+   "busca": "protect com",
+   "preco_centavos": 1999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -1942,24 +1978,6 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-11.jpeg"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "QUEVO",
-   "busca": "quevo",
-   "preco_centavos": 649,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "RAÇÃO PARA CÃES ADULTOS PEDIGREE",
-   "busca": "racao para caes adultos pedigree",
-   "preco_centavos": 239,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE11.png"
   },
   {
    "mercado": "Ultrabox",
@@ -1981,12 +1999,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "REQUEIJÃO CAROLINA",
-   "busca": "requeijao carolina",
-   "preco_centavos": 999,
-   "publicado": "2026-12-15",
+   "produto": "REQUEIJÃO CREMOSO BOUA",
+   "busca": "requeijao cremoso boua",
+   "preco_centavos": 599,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE4.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2008,21 +2026,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "RSS)",
-   "busca": "rss)",
-   "preco_centavos": 1499,
-   "publicado": "2026-12-15",
+   "produto": "RESGATA",
+   "busca": "resgata",
+   "preco_centavos": 1699,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "SABONETE BANHO BANHO",
-   "busca": "sabonete banho banho",
-   "preco_centavos": 349,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Big Box",
@@ -2035,21 +2044,30 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "SABONETE FRANCIS",
-   "busca": "sabonete francis",
-   "preco_centavos": 159,
-   "publicado": "2026-12-15",
+   "produto": "SABONETE EM BARRA BANHO",
+   "busca": "sabonete em barra banho",
+   "preco_centavos": 349,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "SABONETE LUX BOTANICALS 85G",
-   "busca": "sabonete lux botanicals 85g",
-   "preco_centavos": 279,
-   "publicado": "2026-12-15",
+   "produto": "SABONETE EM BARRA FRANCIS",
+   "busca": "sabonete em barra francis",
+   "preco_centavos": 159,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "SABONETE LIQUIDO JOHNSON'S",
+   "busca": "sabonete liquido johnson's",
+   "preco_centavos": 2999,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
   },
   {
    "mercado": "Big Box",
@@ -2059,6 +2077,33 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "SACOS PARA LIXO",
+   "busca": "sacos para lixo",
+   "preco_centavos": 899,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE10.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "Sadia",
+   "busca": "sadia",
+   "preco_centavos": 799,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "Sal Garça",
+   "busca": "sal garca",
+   "preco_centavos": 299,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
   },
   {
    "mercado": "Big Box",
@@ -2086,15 +2131,6 @@
    "publicado": "2026-12-17",
    "campanha": "Especial de Natal - 18 a 28 - DF",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-10.jpeg"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "SALÃO CASA MÁSCARA",
-   "busca": "salao casa mascara",
-   "preco_centavos": 2599,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE9.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2133,15 +2169,6 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-5.jpeg"
   },
   {
-   "mercado": "Tatico",
-   "produto": "salon",
-   "busca": "salon",
-   "preco_centavos": 3899,
-   "publicado": "2026-12-16",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
-  },
-  {
    "mercado": "Dia a Dia",
    "produto": "SALSICHA HOT DOG",
    "busca": "salsicha hot dog",
@@ -2161,12 +2188,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "seda Boom",
-   "busca": "seda boom",
-   "preco_centavos": 2899,
-   "publicado": "2026-12-16",
+   "produto": "Seara)",
+   "busca": "seara)",
+   "preco_centavos": 799,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE7-1.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2179,39 +2206,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "SHAMPOO DOVE 370ML",
-   "busca": "shampoo dove 370ml",
-   "preco_centavos": 2299,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "SHAMPOO HEAD SHOULDERS",
-   "busca": "shampoo head shoulders",
+   "produto": "SHAMPOO HEAD SHOULDERS 200ML",
+   "busca": "shampoo head shoulders 200ml",
    "preco_centavos": 1699,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "SHAMPOO SEDA",
-   "busca": "shampoo seda",
-   "preco_centavos": 1499,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE10.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "SHAMPOO SEDA KIDS FROZEN",
-   "busca": "shampoo seda kids frozen",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE6.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2233,30 +2233,30 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "Super",
-   "busca": "super",
-   "preco_centavos": 599,
-   "publicado": "2026-12-15",
+   "produto": "SUPER FRANGO",
+   "busca": "super frango",
+   "preco_centavos": 499,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE4.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "TEMPERO SAZON",
-   "busca": "tempero sazon",
-   "preco_centavos": 659,
-   "publicado": "2026-12-15",
+   "produto": "SUPER FRANGO FILEZINHO 'ANADO",
+   "busca": "super frango filezinho 'anado",
+   "preco_centavos": 1299,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE2.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
   },
   {
    "mercado": "Tatico",
-   "produto": "TIGELA PARA PREPARO PLASTIC",
-   "busca": "tigela para preparo plastic",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-15",
+   "produto": "TEMPERO EM PÔ SANDELLA 50G",
+   "busca": "tempero em po sandella 50g",
+   "preco_centavos": 329,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2269,12 +2269,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "TOMATE",
-   "busca": "tomate",
-   "preco_centavos": 279,
-   "publicado": "2026-12-15",
+   "produto": "TRADICIONAL",
+   "busca": "tradicional",
+   "preco_centavos": 1399,
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2305,12 +2305,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "VASSOURA PLUMA MILEVA COM CABO",
-   "busca": "vassoura pluma mileva com cabo",
+   "produto": "VASSOURA PLUMA COM CABO",
+   "busca": "vassoura pluma com cabo",
    "preco_centavos": 1149,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
   },
   {
    "mercado": "Dia a Dia",
@@ -2448,15 +2448,6 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5357-cluster-132-pagina-11.jpeg"
   },
   {
-   "mercado": "Tatico",
-   "produto": "WAFER COM COBERTURA BIS ORIGINAL",
-   "busca": "wafer com cobertura bis original",
-   "preco_centavos": 699,
-   "publicado": "2026-12-15",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE3.png"
-  },
-  {
    "mercado": "Dia a Dia",
    "produto": "WAFFLE FORNO DE MINAS SABORES 280G",
    "busca": "waffle forno de minas sabores 280g",
@@ -2503,12 +2494,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "XÍCARA DE OPALINE COM PIRES 210ML",
-   "busca": "xicara de opaline com pires 210ml",
+   "produto": "XICARA DE CHA OPALINE COM PIRES 210ML",
+   "busca": "xicara de cha opaline com pires 210ml",
    "preco_centavos": 1699,
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-21",
    "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_14_12_SITE12.png"
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
   },
   {
    "mercado": "Big Box",
@@ -2518,6 +2509,24 @@
    "publicado": "2026-12-15",
    "campanha": null,
    "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-taguatinga-1103-2026-12-16-pagina-2.webp"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "YoPR",
+   "busca": "yopr",
+   "preco_centavos": 699,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
+  },
+  {
+   "mercado": "Tatico",
+   "produto": "«ER Em",
+   "busca": "«er em",
+   "preco_centavos": 1399,
+   "publicado": "2026-12-21",
+   "campanha": null,
+   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
   }
  ]
 }
