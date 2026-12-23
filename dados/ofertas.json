@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-22T14:28-03:00",
+ "atualizado_em": "2026-12-23T14:09-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
   "Dia a Dia": "erro ao achar o encarte: https://ofertas.diaadiaatacadista.com.br/wp-json/wp/v2/ofertas?per_page=30&_fields=id,date,title,acf respondeu 403",
-  "Ultrabox": "34 página(s), 27 oferta(s)",
-  "Big Box": "33 página(s), 28 oferta(s)",
+  "Ultrabox": "37 página(s), 30 oferta(s)",
+  "Big Box": "40 página(s), 32 oferta(s)",
   "Tatico": "11 página(s), 103 oferta(s)"
  },
  "ofertas": [
@@ -133,6 +133,15 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE3.png"
+  },
+  {
+   "mercado": "Ultrabox",
+   "produto": "Biscoito Champanhe Bauducco",
+   "busca": "biscoito champanhe bauducco",
+   "preco_centavos": 198,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-ofertas-ultra-clube-2026-12-22-pagina-1.webp"
   },
   {
    "mercado": "Tatico",
@@ -693,6 +702,15 @@
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE6.png"
   },
   {
+   "mercado": "Ultrabox",
+   "produto": "Láctea Canto Sabores",
+   "busca": "lactea canto sabores",
+   "preco_centavos": 58,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-ofertas-ultra-clube-2026-12-22-pagina-3.webp"
+  },
+  {
    "mercado": "Big Box",
    "produto": "LAVA",
    "busca": "lava",
@@ -727,6 +745,15 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE9.png"
+  },
+  {
+   "mercado": "Big Box",
+   "produto": "Limpador Perfumado UAU de Desconto Fragrâncias",
+   "busca": "limpador perfumado uau de desconto fragrancias",
+   "preco_centavos": 698,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-09-pagina-16-scaled.webp"
   },
   {
    "mercado": "Tatico",
@@ -952,6 +979,15 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
+  },
+  {
+   "mercado": "Ultrabox",
+   "produto": "Paleta Resfriado",
+   "busca": "paleta resfriado",
+   "preco_centavos": 1398,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-tv-quarta-quinta-2026-12-23-pagina-5.webp"
   },
   {
    "mercado": "Tatico",
@@ -1209,6 +1245,15 @@
    "mercado": "Big Box",
    "produto": "Sabores",
    "busca": "sabores",
+   "preco_centavos": 135,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-acougue-1109-2026-12-23-pagina-2-scaled.webp"
+  },
+  {
+   "mercado": "Big Box",
+   "produto": "Sabores",
+   "busca": "sabores",
    "preco_centavos": 2598,
    "publicado": "2026-12-15",
    "campanha": null,
@@ -1270,6 +1315,15 @@
   },
   {
    "mercado": "Big Box",
+   "produto": "Suco",
+   "busca": "suco",
+   "preco_centavos": 135,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-acougue-1109-2026-12-23-pagina-1-scaled.webp"
+  },
+  {
+   "mercado": "Big Box",
    "produto": "Suína Coca-Cola",
    "busca": "suina coca-cola",
    "preco_centavos": 1598,
@@ -1294,6 +1348,15 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
+  },
+  {
+   "mercado": "Big Box",
+   "produto": "te Concentr; Fragrâncias litro",
+   "busca": "te concentr; fragrancias litro",
+   "preco_centavos": 2198,
+   "publicado": "2026-12-22",
+   "campanha": null,
+   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-revista-natal-1077-2026-12-09-pagina-16-scaled.webp"
   },
   {
    "mercado": "Tatico",
