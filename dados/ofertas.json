@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-25T14:08-03:00",
+ "atualizado_em": "2026-12-26T13:06-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
   "Dia a Dia": "8 página(s), 2 oferta(s)",
-  "Ultrabox": "24 página(s), 3 oferta(s)",
-  "Big Box": "30 página(s), 7 oferta(s)",
-  "Tatico": "11 página(s), 103 oferta(s)"
+  "Ultrabox": "15 página(s), 3 oferta(s)",
+  "Big Box": "27 página(s), 4 oferta(s)",
+  "Tatico": "10 página(s), 93 oferta(s)"
  },
  "ofertas": [
   {
@@ -61,15 +61,6 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "AZEITE DE OLIVA GALLO",
-   "busca": "azeite de oliva gallo",
-   "preco_centavos": 2399,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
@@ -172,30 +163,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "COLHE E)",
-   "busca": "colhe e)",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
-  },
-  {
-   "mercado": "Tatico",
    "produto": "COLORAÇÃO CREME MAXTON",
    "busca": "coloracao creme maxton",
    "preco_centavos": 1199,
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE7.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "Com com",
-   "busca": "com com",
-   "preco_centavos": 1099,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
@@ -262,15 +235,6 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "DADEIRA",
-   "busca": "dadeira",
-   "preco_centavos": 999,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
-  },
-  {
-   "mercado": "Tatico",
    "produto": "DENTALCLEAN SEM ALCOOL",
    "busca": "dentalclean sem alcool",
    "preco_centavos": 1599,
@@ -325,15 +289,6 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "ERVILHA FUGINI 170G",
-   "busca": "ervilha fugini 170g",
-   "preco_centavos": 299,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
-  },
-  {
-   "mercado": "Tatico",
    "produto": "ESCOVA DE MÃO MILEVA PLÁSTICA",
    "busca": "escova de mao mileva plastica",
    "preco_centavos": 299,
@@ -358,15 +313,6 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE8.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "EXTRATO DE TOMATE ELEFANTE 300G",
-   "busca": "extrato de tomate elefante 300g",
-   "preco_centavos": 549,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
@@ -457,15 +403,6 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE5.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "Imperador PALMITO",
-   "busca": "imperador palmito",
-   "preco_centavos": 1999,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
@@ -682,15 +619,6 @@
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "óliva AMEIXA SECA",
-   "busca": "oliva ameixa seca",
-   "preco_centavos": 1299,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
   },
   {
    "mercado": "Tatico",
@@ -964,57 +892,12 @@
   },
   {
    "mercado": "Tatico",
-   "produto": "TEMPERO EM PÔ SANDELLA 50G",
-   "busca": "tempero em po sandella 50g",
-   "preco_centavos": 329,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
-  },
-  {
-   "mercado": "Tatico",
-   "produto": "TRADICIONAL",
-   "busca": "tradicional",
-   "preco_centavos": 1399,
-   "publicado": "2026-12-21",
-   "campanha": null,
-   "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE2.png"
-  },
-  {
-   "mercado": "Tatico",
    "produto": "VASSOURA PLUMA COM CABO",
    "busca": "vassoura pluma com cabo",
    "preco_centavos": 1149,
    "publicado": "2026-12-21",
    "campanha": null,
    "imagem": "https://taticobaratotododia.com.br/bsb/wp-content/uploads/2026/12/TabloideDigital_21_12_SITE11.png"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Vinho Chileno Hote Gran",
-   "busca": "vinho chileno hote gran",
-   "preco_centavos": 998,
-   "publicado": "2026-12-17",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-vinhos-1110-2026-12-18-pagina-1-scaled.webp"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Vinho Chileno Mario",
-   "busca": "vinho chileno mario",
-   "preco_centavos": 4998,
-   "publicado": "2026-12-17",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-vinhos-1110-2026-12-18-pagina-2-scaled.webp"
-  },
-  {
-   "mercado": "Big Box",
-   "produto": "Vinho Chileno Toro D'oro",
-   "busca": "vinho chileno toro d'oro",
-   "preco_centavos": 7998,
-   "publicado": "2026-12-17",
-   "campanha": null,
-   "imagem": "https://institucional.bigbox.com.br/wp-content/uploads/2026/12/bigbox-vinhos-1110-2026-12-18-pagina-1-scaled.webp"
   },
   {
    "mercado": "Tatico",
