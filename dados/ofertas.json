@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-28T17:41-03:00",
+ "atualizado_em": "2026-12-29T14:48-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
   "Dia a Dia": "2 página(s), 41 oferta(s)",
-  "Ultrabox": "15 página(s), 3 oferta(s)",
-  "Big Box": "29 página(s), 4 oferta(s)",
+  "Ultrabox": "26 página(s), 6 oferta(s)",
+  "Big Box": "31 página(s), 4 oferta(s)",
   "Tatico": "9 página(s), 59 oferta(s)"
  },
  "ofertas": [
@@ -747,6 +747,15 @@
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5501-cluster-20-pagina-1-1.jpeg"
   },
   {
+   "mercado": "Ultrabox",
+   "produto": "Pó Tixan Ypê Fragrâncias 2,2kg",
+   "busca": "po tixan ype fragrancias 2,2kg",
+   "preco_centavos": 2298,
+   "publicado": "2026-12-29",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-ofertas-ultra-clube-2026-12-29-pagina-4.webp"
+  },
+  {
    "mercado": "Dia a Dia",
    "produto": "PÓ TODO CICLO SACHÊ NESTA",
    "busca": "po todo ciclo sache nesta",
@@ -781,6 +790,15 @@
    "publicado": "2026-12-28",
    "campanha": "Especial de Ano Novo - 29/12 a 03/1 - DF E ENTORNO",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5501-cluster-20-pagina-2-1.jpeg"
+  },
+  {
+   "mercado": "Ultrabox",
+   "produto": "Rabada Bovina Congelada Cupim",
+   "busca": "rabada bovina congelada cupim",
+   "preco_centavos": 3798,
+   "publicado": "2026-12-29",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-acougue-1121-2026-12-30-pagina-2-scaled.webp"
   },
   {
    "mercado": "Dia a Dia",
@@ -961,6 +979,15 @@
    "publicado": "2026-12-28",
    "campanha": "Especial de Ano Novo - 29/12 a 03/1 - DF E ENTORNO",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5501-cluster-20-pagina-2-1.jpeg"
+  },
+  {
+   "mercado": "Ultrabox",
+   "produto": "Vitamínica Baly Suco de Uva Integral Amare",
+   "busca": "vitaminica baly suco de uva integral amare",
+   "preco_centavos": 135,
+   "publicado": "2026-12-29",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-acougue-1121-2026-12-30-pagina-1-scaled.webp"
   },
   {
    "mercado": "Tatico",
