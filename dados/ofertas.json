@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-30T18:41-03:00",
+ "atualizado_em": "2026-12-31T14:46-03:00",
  "aviso": "Lido por OCR automático: confira o preço na imagem antes de ir ao mercado.",
  "mercados": {
   "Dia a Dia": "2 página(s), 41 oferta(s)",
-  "Ultrabox": "11 página(s), 3 oferta(s)",
+  "Ultrabox": "16 página(s), 4 oferta(s)",
   "Big Box": "4 página(s), 0 oferta(s)",
   "Tatico": "9 página(s), 59 oferta(s)"
  },
@@ -574,6 +574,15 @@
    "publicado": "2026-12-28",
    "campanha": "Especial de Ano Novo - 29/12 a 03/1 - DF E ENTORNO",
    "imagem": "https://ofertas.diaadiaatacadista.com.br/wp-content/uploads/2026/12/campanha-5501-cluster-20-pagina-2-1.jpeg"
+  },
+  {
+   "mercado": "Ultrabox",
+   "produto": "Linhaça Frutos",
+   "busca": "linhaca frutos",
+   "preco_centavos": 798,
+   "publicado": "2026-12-30",
+   "campanha": null,
+   "imagem": "https://ultraboxatacado.com.br/wp-content/uploads/2026/12/ultrabox-ofertas-naturais-2026-12-31-pagina-5.webp"
   },
   {
    "mercado": "Tatico",
